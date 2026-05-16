@@ -443,7 +443,15 @@
           <span id="localCidade">Cidade</span>
           -
           <span id="localEstado">UF</span>
-          • 1,6km de tu
+          • 1,6km de ti
+          <button
+            id="btn-mudar-localizacao"
+            onclick="reiniciarLocalizacao()"
+            title="Mudar localização"
+            style="margin-left:6px;background:none;border:1px solid #d1fae5;color:#16a34a;border-radius:99px;padding:1px 8px;font-size:11px;cursor:pointer;font-weight:600;transition:background 0.2s;"
+            onmouseover="this.style.background='#d1fae5'" onmouseout="this.style.background='none'">
+            📍 Mudar
+          </button>
         </div>
         <div class="text-[13px] flex items-center gap-x-2.5 py-0.5">
           <img alt="Icon" class="h-[13px]" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-4.svg" />
@@ -1745,14 +1753,30 @@
       }
 
       if (resultFinal.isDenied) {
-        // Limpa cookies e refaz o fluxo desde a cidade
+        // Limpa cookies + morada e refaz o fluxo desde o início
         document.cookie = "localCidade=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
         document.cookie = "localEstado=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+        localStorage.removeItem("localMoradaCompleta");
         return fluxoLocalizacao("", cidadeTemp);
       }
 
       atualizarLocalizacao();
     }
+
+    // ── Reiniciar localização (botão "Mudar") ────────────────────
+    window.reiniciarLocalizacao = async function() {
+      // Limpar todos os dados de localização guardados
+      document.cookie = "localCidade=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+      document.cookie = "localEstado=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+      localStorage.removeItem("localMoradaCompleta");
+      // Repor os textos do header
+      document.querySelectorAll("#localCidade").forEach(el => el.textContent = "Cidade");
+      document.querySelectorAll("#localEstado").forEach(el => el.textContent = "UF");
+      const banner = document.getElementById("localCidadeBanner");
+      if (banner) banner.textContent = "tua região";
+      // Re-iniciar o fluxo desde o início
+      await escolherLocalizacao();
+    };
 
     async function escolherLocalizacao() {
       await atualizarLocalizacao();
@@ -1767,209 +1791,6 @@
 
     escolherLocalizacao();
   </script>
-
-</body>
-
-</html>// ── Distritos ────────────────────────────────────────────────────
-const estados = {
-"Aveiro": "AV", "Beja": "BE", "Braga": "BR", "Bragança": "BA", "Castelo Branco": "CB",
-"Coimbra": "CO", "Évora": "EV", "Faro": "FA", "Guarda": "GU", "Leiria": "LE",
-"Lisboa": "LI", "Lisbon": "LI", "Portalegre": "PA", "Porto": "PO", "Oporto": "PO", "Santarém": "SA",
-"Setúbal": "SE", "Viana do Castelo": "VC", "Vila Real": "VR", "Viseu": "VI",
-"Azores": "AC", "Açores": "AC", "Madeira": "MA"
-};
-
-const estados_input = {
-AV: "Aveiro", BE: "Beja", BR: "Braga", BA: "Bragança", CB: "Castelo Branco",
-CO: "Coimbra", EV: "Évora", FA: "Faro", GU: "Guarda", LE: "Leiria",
-LI: "Lisboa", PA: "Portalegre", PO: "Porto", SA: "Santarém",
-SE: "Setúbal", VC: "Viana do Castelo", VR: "Vila Real", VI: "Viseu",
-AC: "Açores", MA: "Madeira"
-};
-
-const cidades_por_estados = [
-["AV", "Águeda"], ["AV", "Albergaria-a-Velha"], ["AV", "Anadia"], ["AV", "Arouca"], ["AV", "Aveiro"], ["AV", "Castelo de
-Paiva"], ["AV", "Espinho"], ["AV", "Estarreja"], ["AV", "Ílhavo"], ["AV", "Mealhada"], ["AV", "Murtosa"], ["AV",
-"Oliveira de Azeméis"], ["AV", "Oliveira do Bairro"], ["AV", "Ovar"], ["AV", "Santa Maria da Feira"], ["AV", "São João
-da Madeira"], ["AV", "Sever do Vouga"], ["AV", "Vagos"], ["AV", "Vale de Cambra"],
-["BE", "Aljustrel"], ["BE", "Almodôvar"], ["BE", "Alvito"], ["BE", "Barrancos"], ["BE", "Beja"], ["BE", "Castro Verde"],
-["BE", "Cuba"], ["BE", "Ferreira do Alentejo"], ["BE", "Mértola"], ["BE", "Moura"], ["BE", "Odemira"], ["BE",
-"Ourique"], ["BE", "Serpa"], ["BE", "Vidigueira"],
-["BR", "Amares"], ["BR", "Barcelos"], ["BR", "Braga"], ["BR", "Cabeceiras de Basto"], ["BR", "Celorico de Basto"],
-["BR", "Esposende"], ["BR", "Fafe"], ["BR", "Guimarães"], ["BR", "Póvoa de Lanhoso"], ["BR", "Terras de Bouro"], ["BR",
-"Vieira do Minho"], ["BR", "Vila Nova de Famalicão"], ["BR", "Vila Verde"], ["BR", "Vizela"],
-["BA", "Alfândega da Fé"], ["BA", "Bragança"], ["BA", "Carrazeda de Ansiães"], ["BA", "Freixo de Espada à Cinta"],
-["BA", "Macedo de Cavaleiros"], ["BA", "Miranda do Douro"], ["BA", "Mirandela"], ["BA", "Mogadouro"], ["BA", "Torre de
-Moncorvo"], ["BA", "Vila Flor"], ["BA", "Vimioso"], ["BA", "Vinhais"],
-["CB", "Belmonte"], ["CB", "Castelo Branco"], ["CB", "Covilhã"], ["CB", "Fundão"], ["CB", "Idanha-a-Nova"], ["CB",
-"Oleiros"], ["CB", "Penamacor"], ["CB", "Proença-a-Nova"], ["CB", "Sertã"], ["CB", "Vila de Rei"], ["CB", "Vila Velha de
-Ródão"],
-["CO", "Arganil"], ["CO", "Cantanhede"], ["CO", "Coimbra"], ["CO", "Condeixa-a-Nova"], ["CO", "Figueira da Foz"], ["CO",
-"Góis"], ["CO", "Lousã"], ["CO", "Mira"], ["CO", "Miranda do Corvo"], ["CO", "Montemor-o-Velho"], ["CO", "Oliveira do
-Hospital"], ["CO", "Pampilhosa da Serra"], ["CO", "Penacova"], ["CO", "Penela"], ["CO", "Soure"], ["CO", "Tábua"],
-["CO", "Vila Nova de Poiares"],
-["EV", "Alandroal"], ["EV", "Arraiolos"], ["EV", "Borba"], ["EV", "Estremoz"], ["EV", "Évora"], ["EV",
-"Montemor-o-Novo"], ["EV", "Mora"], ["EV", "Mourão"], ["EV", "Portel"], ["EV", "Redondo"], ["EV", "Reguengos de
-Monsaraz"], ["EV", "Vendas Novas"], ["EV", "Viana do Alentejo"], ["EV", "Vila Viçosa"],
-["FA", "Albufeira"], ["FA", "Alcoutim"], ["FA", "Aljezur"], ["FA", "Castro Marim"], ["FA", "Faro"], ["FA", "Lagoa"],
-["FA", "Lagos"], ["FA", "Loulé"], ["FA", "Monchique"], ["FA", "Olhão"], ["FA", "Portimão"], ["FA", "São Brás de
-Alportel"], ["FA", "Silves"], ["FA", "Tavira"], ["FA", "Vila do Bispo"], ["FA", "Vila Real de Santo António"],
-["GU", "Aguiar da Beira"], ["GU", "Almeida"], ["GU", "Celorico da Beira"], ["GU", "Figueira de Castelo Rodrigo"], ["GU",
-"Fornos de Algodres"], ["GU", "Gouveia"], ["GU", "Guarda"], ["GU", "Manteigas"], ["GU", "Mêda"], ["GU", "Pinhel"],
-["GU", "Sabugal"], ["GU", "Seia"], ["GU", "Trancoso"], ["GU", "Vila Nova de Foz Côa"],
-["LE", "Alcobaça"], ["LE", "Alvaiázere"], ["LE", "Ansião"], ["LE", "Batalha"], ["LE", "Bombarral"], ["LE", "Caldas da
-Rainha"], ["LE", "Castanheira de Pêra"], ["LE", "Figueiró dos Vinhos"], ["LE", "Leiria"], ["LE", "Marinha Grande"],
-["LE", "Nazaré"], ["LE", "Óbidos"], ["LE", "Pedrógão Grande"], ["LE", "Peniche"], ["LE", "Pombal"], ["LE", "Porto de
-Mós"],
-["LI", "Alenquer"], ["LI", "Amadora"], ["LI", "Arruda dos Vinhos"], ["LI", "Azambuja"], ["LI", "Cadaval"], ["LI",
-"Cascais"], ["LI", "Lisboa"], ["LI", "Loures"], ["LI", "Lourinhã"], ["LI", "Mafra"], ["LI", "Odivelas"], ["LI",
-"Oeiras"], ["LI", "Sintra"], ["LI", "Sobral de Monte Agraço"], ["LI", "Torres Vedras"], ["LI", "Vila Franca de Xira"],
-["PA", "Alter do Chão"], ["PA", "Arronches"], ["PA", "Avis"], ["PA", "Campo Maior"], ["PA", "Castelo de Vide"], ["PA",
-"Crato"], ["PA", "Elvas"], ["PA", "Fronteira"], ["PA", "Gavião"], ["PA", "Marvão"], ["PA", "Monforte"], ["PA", "Nisa"],
-["PA", "Ponte de Sor"], ["PA", "Portalegre"], ["PA", "Sousel"],
-["PO", "Amarante"], ["PO", "Baião"], ["PO", "Felgueiras"], ["PO", "Gondomar"], ["PO", "Lousada"], ["PO", "Maia"], ["PO",
-"Marco de Canaveses"], ["PO", "Matosinhos"], ["PO", "Paços de Ferreira"], ["PO", "Paredes"], ["PO", "Penafiel"], ["PO",
-"Porto"], ["PO", "Póvoa de Varzim"], ["PO", "Santo Tirso"], ["PO", "Trofa"], ["PO", "Valongo"], ["PO", "Vila do Conde"],
-["PO", "Vila Nova de Gaia"],
-["SA", "Abrantes"], ["SA", "Alcanena"], ["SA", "Almeirim"], ["SA", "Alpiarça"], ["SA", "Benavente"], ["SA", "Cartaxo"],
-["SA", "Chamusca"], ["SA", "Constância"], ["SA", "Coruche"], ["SA", "Entroncamento"], ["SA", "Ferreira do Zêzere"],
-["SA", "Golegã"], ["SA", "Mação"], ["SA", "Ourém"], ["SA", "Rio Maior"], ["SA", "Salvaterra de Magos"], ["SA",
-"Santarém"], ["SA", "Sardoal"], ["SA", "Tomar"], ["SA", "Torres Novas"], ["SA", "Vila Nova da Barquinha"],
-["SE", "Alcácer do Sal"], ["SE", "Alcochete"], ["SE", "Almada"], ["SE", "Barreiro"], ["SE", "Grândola"], ["SE",
-"Moita"], ["SE", "Montijo"], ["SE", "Palmela"], ["SE", "Santiago do Cacém"], ["SE", "Seixal"], ["SE", "Sesimbra"],
-["SE", "Setúbal"], ["SE", "Sines"],
-["VC", "Arcos de Valdevez"], ["VC", "Caminha"], ["VC", "Melgaço"], ["VC", "Monção"], ["VC", "Paredes de Coura"], ["VC",
-"Ponte da Barca"], ["VC", "Ponte de Lima"], ["VC", "Valença"], ["VC", "Viana do Castelo"], ["VC", "Vila Nova de
-Cerveira"],
-["VR", "Alijó"], ["VR", "Boticas"], ["VR", "Chaves"], ["VR", "Mesão Frio"], ["VR", "Mondim de Basto"], ["VR",
-"Montalegre"], ["VR", "Murça"], ["VR", "Peso da Régua"], ["VR", "Ribeira de Pena"], ["VR", "Sabrosa"], ["VR", "Santa
-Marta de Penaguião"], ["VR", "Valpaços"], ["VR", "Vila Pouca de Aguiar"], ["VR", "Vila Real"],
-["VI", "Armamar"], ["VI", "Carregal do Sal"], ["VI", "Castro Daire"], ["VI", "Cinfães"], ["VI", "Lamego"], ["VI",
-"Mangualde"], ["VI", "Moimenta da Beira"], ["VI", "Mortágua"], ["VI", "Nelas"], ["VI", "Oliveira de Frades"], ["VI",
-"Penalva do Castelo"], ["VI", "Penedono"], ["VI", "Resende"], ["VI", "Santa Comba Dão"], ["VI", "São João da
-Pesqueira"], ["VI", "São Pedro do Sul"], ["VI", "Sátão"], ["VI", "Sernancelhe"], ["VI", "Tabuaço"], ["VI", "Tarouca"],
-["VI", "Tondela"], ["VI", "Vila Nova de Paiva"], ["VI", "Viseu"], ["VI", "Vouzela"],
-["AC", "Angra do Heroísmo"], ["AC", "Calheta"], ["AC", "Corvo"], ["AC", "Horta"], ["AC", "Lagoa"], ["AC", "Lajes das
-Flores"], ["AC", "Lajes do Pico"], ["AC", "Madalena"], ["AC", "Nordeste"], ["AC", "Ponta Delgada"], ["AC", "Povoação"],
-["AC", "Praia da Vitória"], ["AC", "Ribeira Grande"], ["AC", "Santa Cruz da Graciosa"], ["AC", "Santa Cruz das Flores"],
-["AC", "São Roque do Pico"], ["AC", "Velas"], ["AC", "Vila do Porto"], ["AC", "Vila Franca do Campo"],
-["MA", "Calheta"], ["MA", "Câmara de Lobos"], ["MA", "Funchal"], ["MA", "Machico"], ["MA", "Ponta do Sol"], ["MA",
-"Porto Moniz"], ["MA", "Porto Santo"], ["MA", "Ribeira Brava"], ["MA", "Santa Cruz"], ["MA", "Santana"], ["MA", "São
-Vicente"]
-];
-
-// ── Update UI with location ────────────────────────────────────
-async function atualizarLocalizacao() {
-let cidade = getCookie("localCidade");
-let estado = getCookie("localEstado");
-if (!cidade || !estado) {
-({ city: cidade, region: estado } = await fetchLocation());
-}
-document.querySelectorAll("#localCidade").forEach(el => el.textContent = cidade);
-document.querySelectorAll("#localEstado").forEach(el => el.textContent = estado);
-const banner = document.getElementById("localCidadeBanner");
-if (banner) banner.textContent = cidade;
-}
-
-// ── Modal de seleção de estado/cidade ─────────────────────────
-async function fluxoLocalizacao(ufInicial, cidadeTemp) {
-
-// ── PASSO 1: Selecionar estado ──────────────────────────────
-let { value: estadoEscolhido } = await Swal.fire({
-title: "Procure a loja mais perto de si!",
-text: "Escolha o seu distrito:",
-input: "select",
-inputOptions: estados_input,
-inputPlaceholder: "Escolha o seu distrito",
-inputValue: ufInicial,
-confirmButtonText: "Próximo →",
-confirmButtonColor: "#16a34a",
-allowOutsideClick: false,
-allowEscapeKey: false,
-inputValidator: value => value ? undefined : "Por favor, escolha o seu distrito."
-});
-
-if (!estadoEscolhido) return;
-setCookie("localEstado", estadoEscolhido, 365);
-
-let quais_opt_de_cidade = [];
-cidades_por_estados.forEach(item => {
-if (item[0] === estadoEscolhido) quais_opt_de_cidade.push(item[1]);
-});
-
-// ── PASSO 2: Selecionar cidade (com botão Voltar) ──────────
-let resultCidade = await Swal.fire({
-title: "Estamos quase lá...",
-text: "Agora, selecione o seu concelho:",
-input: "select",
-inputOptions: quais_opt_de_cidade,
-inputValue: Math.max(0, quais_opt_de_cidade.indexOf(cidadeTemp)),
-confirmButtonText: "Procurar loja mais próxima!",
-confirmButtonColor: "#16a34a",
-showDenyButton: true,
-denyButtonText: "← Trocar distrito",
-denyButtonColor: "#6b7280",
-allowOutsideClick: false,
-allowEscapeKey: false,
-inputValidator: value => (value !== "" && value !== undefined && value !== null) ? undefined : "Por favor, escolha o seu
-concelho.",
-});
-
-// Clicou em "Trocar estado" → volta pro passo 1
-if (resultCidade.isDenied) {
-return fluxoLocalizacao(estadoEscolhido, cidadeTemp);
-}
-
-if (resultCidade.value === undefined || resultCidade.value === false) return;
-
-let cidadeEscolhida = quais_opt_de_cidade[resultCidade.value];
-setCookie("localCidade", cidadeEscolhida, 365);
-
-// ── PASSO 3: Loading ────────────────────────────────────────
-await Swal.fire({
-title: "Procurando a loja mais próxima...",
-html: `A procurar a loja mais perto de si em <b>${cidadeEscolhida}</b>...`,
-timer: 5000,
-timerProgressBar: true,
-allowOutsideClick: false,
-didOpen: () => Swal.showLoading(),
-});
-
-// ── PASSO 4: Sucesso (com opção de corrigir cidade) ─────────
-let resultFinal = await Swal.fire({
-html: `A loja mais próxima fica a <b>1,6km</b> de si! A sua encomenda chegará entre 30 a 50 minutos.`,
-icon: "success",
-confirmButtonText: "Ver cardápio de ofertas!",
-confirmButtonColor: "#16a34a",
-showDenyButton: true,
-denyButtonText: "Concelho errado? Corrigir",
-denyButtonColor: "#9ca3af",
-allowOutsideClick: false,
-});
-
-if (resultFinal.isDenied) {
-// Limpa cookies e refaz o fluxo desde a cidade
-document.cookie = "localCidade=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
-document.cookie = "localEstado=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
-return fluxoLocalizacao("", cidadeTemp);
-}
-
-atualizarLocalizacao();
-}
-
-async function escolherLocalizacao() {
-await atualizarLocalizacao();
-if (checkCookie("localCidade") && checkCookie("localEstado")) return;
-
-let buscarLocalizacao = await fetchLocation();
-let uf = estados[buscarLocalizacao.region] || "";
-let cidadeTemp = buscarLocalizacao.city;
-
-await fluxoLocalizacao(uf, cidadeTemp);
-}
-
-escolherLocalizacao();
-</script>
 
 </body>
 
