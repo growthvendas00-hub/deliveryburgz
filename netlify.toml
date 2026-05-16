@@ -1,0 +1,32 @@
+# ── Netlify Configuration ─────────────────────────────────────────
+# Documentação: https://docs.netlify.com/configure-builds/file-based-configuration/
+
+[build]
+  # Pasta publicada (raiz do site estático)
+  publish = "."
+
+  # Pasta das funções serverless
+  functions = "netlify/functions"
+
+# ── Headers de segurança para todas as páginas ───────────────────
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# ── CORS permissivo apenas para as Functions ─────────────────────
+[[headers]]
+  for = "/.netlify/functions/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
+    Access-Control-Allow-Methods = "POST, OPTIONS"
+    Access-Control-Allow-Headers = "Content-Type"
+
+# ── Redirecionar 404 → index (SPA fallback opcional) ─────────────
+# Descomenta se precisares de rotas SPA:
+# [[redirects]]
+#   from = "/*"
+#   to = "/index.html"
+#   status = 200

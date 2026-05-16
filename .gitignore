@@ -1,0 +1,22 @@
+# ── Ficheiros sensíveis ────────────────────────────────────────────
+.env
+.env.local
+.env.*
+
+# ── Node modules (se algum dia usar npm) ─────────────────────────
+node_modules/
+
+# ── Logs ─────────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+
+# ── Sistema operativo ─────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE / editores ────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo

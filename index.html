@@ -1,0 +1,1976 @@
+﻿<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18137498013"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'AW-18137498013');
+  </script>
+  <script>
+    window.googlePixelId = "69f937f98d8afd7614d363e1";
+    var a = document.createElement("script");
+    a.setAttribute("async", "");
+    a.setAttribute("defer", "");
+    a.setAttribute("src", "../cdn.utmify.com.br/scripts/pixel/pixel-google.js");
+    document.head.appendChild(a);
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="preconnect" href="https://fonts.googleapis.com/" />
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;900&amp;display=swap"
+    rel="stylesheet" />
+  <title>
+    BURGZ Delivery
+  </title>
+  <script src="https://cdn.tailwindcss.com/">
+  </script>
+  <script>
+    tailwind.config = {
+      content: [],
+      theme: {
+        extend: {
+          fontFamily: {
+            poppins: ["Poppins", "sans-serif"],
+            monospace: ["monospace"],
+          },
+          keyframes: {
+            fadeInDown: {
+              '0%': { opacity: '0', transform: 'translateY(-20px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+            fadeInUp: {
+              '0%': { opacity: '0', transform: 'translateY(20px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+            fadeIn: {
+              '0%': { opacity: '0' },
+              '100%': { opacity: '1' },
+            },
+            scaleIn: {
+              '0%': { opacity: '0', transform: 'scale(0.85)' },
+              '100%': { opacity: '1', transform: 'scale(1)' },
+            },
+            pulse: {
+              '0%, 100%': { opacity: '1' },
+              '50%': { opacity: '0.6' },
+            },
+            slideInLeft: {
+              '0%': { opacity: '0', transform: 'translateX(-30px)' },
+              '100%': { opacity: '1', transform: 'translateX(0)' },
+            },
+          },
+          animation: {
+            fadeInDown: 'fadeInDown 0.6s ease-out both',
+            fadeInUp: 'fadeInUp 0.6s ease-out both',
+            fadeIn: 'fadeIn 0.5s ease-out both',
+            scaleIn: 'scaleIn 0.5s ease-out both',
+            pulse: 'pulse 2s ease-in-out infinite',
+            slideInLeft: 'slideInLeft 0.5s ease-out both',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* Poppins agora vem do Google Fonts – funciona em Safari/iOS */
+
+    /* ── Scroll-reveal ── */
+    .reveal {
+      opacity: 0;
+      -webkit-transform: translateY(22px);
+      transform: translateY(22px);
+      -webkit-transition: opacity 0.55s ease, -webkit-transform 0.55s ease;
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      -webkit-transform: translateY(0);
+      transform: translateY(0);
+    }
+
+    .reveal-left {
+      opacity: 0;
+      -webkit-transform: translateX(-22px);
+      transform: translateX(-22px);
+      -webkit-transition: opacity 0.55s ease, -webkit-transform 0.55s ease;
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+
+    .reveal-left.visible {
+      opacity: 1;
+      -webkit-transform: translateX(0);
+      transform: translateX(0);
+    }
+
+    /* ── Card hover ── */
+    .product-card {
+      -webkit-transition: box-shadow 0.22s ease, border-color 0.22s ease, background-color 0.22s ease;
+      transition: box-shadow 0.22s ease, border-color 0.22s ease, background-color 0.22s ease;
+    }
+
+    .product-card:hover {
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.10);
+    }
+
+    .product-card img {
+      -webkit-transition: -webkit-transform 0.32s ease;
+      transition: transform 0.32s ease;
+    }
+
+    .product-card:hover img {
+      -webkit-transform: scale(1.06);
+      transform: scale(1.06);
+    }
+
+    /* ── Nav tab underline ── */
+    .nav-link {
+      position: relative;
+      transition: color 0.2s;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 0;
+      height: 2px;
+      background: #fff;
+      transition: width 0.25s ease;
+    }
+
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      width: 80%;
+    }
+
+    .nav-link.active {
+      border-top-color: white !important;
+    }
+
+    /* ── Countdown flash ── */
+    @-webkit-keyframes countFlash {
+      0% {
+        background-color: #dc2626;
+      }
+
+      50% {
+        background-color: #b91c1c;
+      }
+
+      100% {
+        background-color: #dc2626;
+      }
+    }
+
+    @keyframes countFlash {
+      0% {
+        background-color: #dc2626;
+      }
+
+      50% {
+        background-color: #b91c1c;
+      }
+
+      100% {
+        background-color: #dc2626;
+      }
+    }
+
+    .countdown-num {
+      -webkit-animation: countFlash 1s ease-in-out infinite;
+      animation: countFlash 1s ease-in-out infinite;
+    }
+
+    /* ── "ABERTO" badge pulse ── */
+    @-webkit-keyframes badgePulse {
+
+      0%,
+      100% {
+        box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.5);
+      }
+
+      50% {
+        box-shadow: 0 0 0 8px rgba(22, 163, 74, 0);
+      }
+    }
+
+    @keyframes badgePulse {
+
+      0%,
+      100% {
+        box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.5);
+      }
+
+      50% {
+        box-shadow: 0 0 0 8px rgba(22, 163, 74, 0);
+      }
+    }
+
+    .open-badge {
+      -webkit-animation: badgePulse 2s ease-in-out infinite;
+      animation: badgePulse 2s ease-in-out infinite;
+    }
+
+    /* ── Promo banners ── */
+    .promo-banner {
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .promo-banner:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    }
+
+    /* ── Section heading ── */
+    .section-heading::before {
+      content: '';
+      display: inline-block;
+      width: 4px;
+      height: 1em;
+      background: #15803d;
+      border-radius: 2px;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+
+    /* ── CTA button ── */
+    .cta-btn {
+      transition: background-color 0.18s, transform 0.12s, box-shadow 0.18s;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+    }
+
+    .cta-btn:active {
+      transform: translateY(0);
+      box-shadow: none;
+    }
+
+    /* ── Stagger children ── */
+    .stagger>*:nth-child(1) {
+      transition-delay: 0.05s;
+    }
+
+    .stagger>*:nth-child(2) {
+      transition-delay: 0.12s;
+    }
+
+    .stagger>*:nth-child(3) {
+      transition-delay: 0.19s;
+    }
+
+    .stagger>*:nth-child(4) {
+      transition-delay: 0.26s;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <link rel="stylesheet" href="../cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body class="text-neutral-700 text-base font-normal bg-white font-poppins overflow-x-hidden">
+  <!-- ── ABERTO badge fixo – fora de qualquer container ── -->
+  <style>
+    @-webkit-keyframes pisca {
+
+      0%,
+      100% {
+        opacity: 1
+      }
+
+      50% {
+        opacity: 0.15
+      }
+    }
+
+    @keyframes pisca {
+
+      0%,
+      100% {
+        opacity: 1
+      }
+
+      50% {
+        opacity: 0.15
+      }
+    }
+
+    @-webkit-keyframes pulsar {
+
+      0%,
+      100% {
+        box-shadow: 0 0 0 0 rgba(21, 128, 61, 0.6);
+      }
+
+      50% {
+        box-shadow: 0 0 0 9px rgba(21, 128, 61, 0);
+      }
+    }
+
+    @keyframes pulsar {
+
+      0%,
+      100% {
+        box-shadow: 0 0 0 0 rgba(21, 128, 61, 0.6);
+      }
+
+      50% {
+        box-shadow: 0 0 0 9px rgba(21, 128, 61, 0);
+      }
+    }
+
+    .card-pulsar {
+      -webkit-animation: pulsar 1.6s ease-in-out infinite;
+      animation: pulsar 1.6s ease-in-out infinite;
+    }
+
+    #badge-aberto {
+      position: fixed;
+      top: 10px;
+      left: 10px;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0fdf4;
+      color: #16a34a;
+      font-weight: 700;
+      font-size: 13px;
+      font-family: 'Poppins', sans-serif;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1.5px solid #bbf7d0;
+      box-shadow: 0 2px 10px rgba(22, 163, 74, 0.15);
+      pointer-events: none;
+    }
+
+    #badge-aberto .dot {
+      width: 8px;
+      height: 8px;
+      background: #16a34a;
+      border-radius: 50%;
+      -webkit-animation: pisca 1.4s ease-in-out infinite;
+      animation: pisca 1.4s ease-in-out infinite;
+      flex-shrink: 0;
+    }
+
+    #badge-aberto .horario-txt {
+      font-size: 11px;
+      font-weight: 400;
+    }
+  </style>
+  <div id="badge-aberto">
+    <span class="dot"></span>
+    <span id="status-loja">ABERTO</span>
+    <span class="horario-txt" id="horario-fechamento" style="display:none;"></span>
+  </div>
+  <script>
+    (function () {
+      var h = new Date().getHours();
+      var horarioEl = document.getElementById('horario-fechamento');
+      if (h >= 0 && h < 2) {
+        horarioEl.textContent = '· até 02:00';
+        horarioEl.style.display = 'inline';
+      }
+    })();
+  </script>
+  <!-- ═══════════════════════ HEADER ═══════════════════════ -->
+  <header class="bg-white border-b border-b-slate-50" id="top">
+    <!-- Hero banner -->
+    <div class="relative bg-black bg-[url('images/background.webp')] bg-cover bg-center h-[172px] animate-fadeIn">
+      <!-- Logo circle -->
+      <div
+        class="absolute bg-black shadow-[rgba(0,0,0,0.16)_0px_0px_10px_0px] h-[120px] left-[calc(50%_-_60px)] w-[120px] z-[5] overflow-hidden mx-auto rounded-full border-4 border-solid border-white top-[55px] animate-scaleIn"
+        style="animation-delay:0.2s">
+        <figure class="h-full w-full">
+          <img alt="BURGZ Delivery" class="inline h-full object-cover align-baseline w-full" src="images/logo.webp"
+            title="BURGZ Delivery" />
+        </figure>
+      </div>
+      <div class="relative bg-white h-[65px] z-[1] rounded-t-[40px] top-[110px]">
+      </div>
+    </div>
+    <!-- Store info -->
+    <div class="max-w-[1200px] w-full mx-auto px-5 md:px-[30px]">
+      <div class="items-center flex flex-col text-center pt-[5px] animate-fadeInUp" style="animation-delay:0.35s">
+        <h1 class="text-black text-2xl font-black font-poppins md:text-[32px]">
+          BURGZ Delivery
+        </h1>
+        <div class="text-[13px] gap-x-2.5 flex flex-wrap justify-center min-h-[auto] min-w-[auto] gap-y-1 py-0.5">
+          <span class="flex items-center gap-1">
+            <i class="italic">
+              <img alt="Icon" class="inline-block h-[13px]"
+                src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-1.svg" />
+            </i>
+            Encomenda Mínima
+            <b class="font-bold">
+              € 10,00
+            </b>
+          </span>
+          <div class="flex items-center gap-1">
+            <img alt="Icon" class="inline-block h-[13px]"
+              src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-2.svg" />
+            <span>
+              <b class="font-bold">
+                25-45
+              </b>
+              min
+            </span>
+            •
+            <span class="text-green-700">
+              Grátis
+            </span>
+          </div>
+        </div>
+        <div class="text-[13px] flex items-center gap-[3px] py-0.5">
+          <img alt="Icon" class="h-[13px]" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-3.svg" />
+          <span id="localCidade">Cidade</span>
+          -
+          <span id="localEstado">UF</span>
+          • 1,6km de tu
+        </div>
+        <div class="text-[13px] flex items-center gap-x-2.5 py-0.5">
+          <img alt="Icon" class="h-[13px]" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-4.svg" />
+          <b class="font-bold">
+            4,9/5
+          </b>
+          (2.136 Avaliações)
+        </div>
+        <!-- ABERTO badge movido para fora do header -->
+      </div>
+    </div>
+    <!-- Category nav -->
+    <nav aria-label="Menu categories" class="bg-black p-2.5">
+      <div class="items-center flex justify-center max-w-[1200px] gap-y-2.5 w-full mx-auto px-5 md:px-[30px]">
+        <div
+          class="items-center flex justify-start min-h-[auto] min-w-[auto] overflow-x-auto overflow-y-hidden md:justify-center scrollbar-hide">
+          <a class="nav-link text-white font-bold block text-nowrap px-5 py-[5px] border-t-2 border-transparent transition-colors duration-200 hover:text-white"
+            data-section="pague-1-leve-2" href="#pague-1-leve-2" title="Mais Vendidos">
+            Mais Vendidos
+          </a>
+          <a class="nav-link text-white font-bold block text-nowrap px-5 py-[5px] border-t-2 border-transparent transition-colors duration-200 hover:text-white"
+            data-section="pague-1-leve-2-zero" href="#pague-1-leve-2-zero" title="Menus Especiais">
+            Menus Especiais
+          </a>
+          <a class="nav-link text-white font-bold block text-nowrap px-5 py-[5px] border-t-2 border-transparent transition-colors duration-200 hover:text-white"
+            data-section="Ofertas" href="#Ofertas" title="Ofertas Exclusivas de Hoje">
+            Ofertas Exclusivas de Hoje
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- ═══════════════════════ MAIN ═══════════════════════ -->
+  <main class="mt-[5px]">
+    <div class="max-w-[1200px] w-full mx-auto px-5 md:px-[30px]">
+      <!-- Promo banners -->
+      <div
+        class="reveal promo-banner text-green-700 text-sm outline-green-700 outline outline-2 text-center w-full my-2.5 px-[2.5%] py-2.5 rounded-[10px]">
+        <b class="font-bold">
+          Entrega Grátis
+        </b>
+        para
+        <b class="font-bold" id="localCidadeBanner">
+          tua região
+        </b>
+        !
+      </div>
+      <div
+        class="reveal promo-banner text-red-700 text-sm outline outline-2 text-center w-full my-2.5 px-[2.5%] py-2.5 rounded-[10px]"
+        style="transition-delay:0.1s">
+        Aproveite nossa
+        <b class="font-bold">
+          promoção compre qualquer menu e receba
+        </b>
+        2 Suflair 🍫
+      </div>
+      <!-- ── MAIS VENDIDOS ── -->
+      <section class="pt-2" id="pague-1-leve-2">
+        <h2 class="section-heading text-black text-xl font-semibold mb-[5px] reveal">
+          Mais Vendidos! 🔥
+        </h2>
+        <div class="gap-x-2.5 grid grid-cols-1 gap-y-2.5 w-full md:grid-cols-3 stagger">
+          <!-- Card 1 -->
+          <div class="reveal w-full">
+            <a class='product-card items-center bg-white flex grow justify-between border-stone-300 px-[15px] py-2.5 rounded-2xl border-2 border-solid hover:bg-slate-50 hover:border-black h-full'
+              href='produtos/combo01/index.html'>
+              <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
+                <h3 class="font-bold">
+                  2X MENU - Crispy Bacon em dobro + 2X Coca-Cola + 2X Fritas
+                </h3>
+                <span class="text-sm">
+                  Portes Grátis
+                </span>
+                <span class="text-sm line-through">
+                  De € 19,90
+                </span>
+                <span class="text-green-700 text-lg font-bold">
+                  Por € 14,97
+                </span>
+              </div>
+              <div class="flex shrink-0">
+                <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+                  <img alt="Menu Crispy Bacon" class="h-full object-cover w-full"
+                    src="https://c.animaapp.com/mn82whciHgPeYs/assets/combo1.webp" />
+                </figure>
+              </div>
+            </a>
+          </div>
+          <!-- Card 2 -->
+          <div class="reveal w-full" style="transition-delay:0.07s">
+            <a class='product-card items-center bg-white flex grow justify-between border-stone-300 px-[15px] py-2.5 rounded-2xl border-2 border-solid hover:bg-slate-50 hover:border-black h-full'
+              href='produtos/combo02/index.html'>
+              <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
+                <h3 class="font-bold">
+                  MENU Família 5 Lanches + Bebida + Fritas
+                </h3>
+                <span class="text-sm">
+                  Portes Grátis
+                </span>
+                <span class="text-sm line-through">
+                  De € 34,90
+                </span>
+                <span class="text-green-700 text-lg font-bold">
+                  Por € 25,93
+                </span>
+              </div>
+              <div class="flex shrink-0">
+                <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+                  <img alt="Menu Família" class="h-full object-cover w-full"
+                    src="https://c.animaapp.com/mn82whciHgPeYs/assets/combo2.webp" />
+                </figure>
+              </div>
+            </a>
+          </div>
+          <!-- Card 3 (featured) -->
+          <div class="reveal w-full" style="transition-delay:0.14s">
+            <a class='product-card card-pulsar items-center bg-white flex grow justify-between border-green-700 px-[15px] py-2.5 rounded-2xl border-2 border-solid hover:bg-slate-50 h-full'
+              href='produtos/combo03/index.html'>
+              <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
+                <span class="text-black text-sm bg-fuchsia-200 block text-center mb-0.5 p-0.5 rounded-lg">
+                  <b class="font-bold">
+                    EM DOBRO 🍔
+                  </b>
+                </span>
+                <h3 class="font-bold">
+                  RODÍZIO EM CASA - 6X Hambúrgueres + 500g de Fritas + 500g Nuggets + 2X Coca Cola 2L + 4 Molhos
+                  Especiais
+                </h3>
+                <span class="text-sm">
+                  Portes Grátis
+                </span>
+                <span class="text-zinc-700 text-sm bg-gray-200 block text-left my-0.5 p-2.5 rounded-lg">
+                  Promoção válida somente
+                  <b class="font-bold">
+                    HOJE!
+                  </b>
+                </span>
+                <span class="text-sm line-through">
+                  De € 52,90
+                </span>
+                <span class="text-green-700 text-xl font-bold">
+                  <b class="text-white font-black bg-green-700 px-1 rounded-lg">
+                    Por € 37,85
+                  </b>
+                </span>
+                <span class="text-sm">
+                  <i class="italic">
+                    A maioria dos clientes escolhe esse porque é o melhor custo-benefício!
+                  </i>
+                </span>
+                <span class="text-xs mt-1">
+                  🔥 Apenas
+                  <b class="text-white font-bold bg-red-600 px-1 rounded-lg">
+                    <span class="text-sm">
+                      8
+                    </span>
+                    menu(s)
+                  </b>
+                  com este preço especial
+                </span>
+              </div>
+              <div class="flex shrink-0">
+                <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+                  <img alt="Rodízio em Casa" class="h-full object-cover w-full"
+                    src="https://c.animaapp.com/mn82whciHgPeYs/assets/combo3.webp" />
+                </figure>
+              </div>
+            </a>
+          </div>
+        </div>
+        <!-- Countdown 1 -->
+        <div
+          class="reveal text-red-600 text-sm bg-red-100 outline outline-2 text-center w-full my-2.5 px-[2.5%] py-2.5 rounded-[10px]">
+          <b class="font-bold">
+            A promoção vai acabar em:
+          </b>
+          <div class="items-center flex justify-center gap-x-5 gap-y-5">
+            <div class="items-center flex flex-col justify-center py-[12.8px]">
+              <span
+                class="countdown-num text-white text-[22.4px] font-semibold bg-red-600 block w-full p-2.5 min-w-[56px] rounded-[5px]"
+                id="timer1-min">
+                56
+              </span>
+              <p class="text-base">
+                Minutos
+              </p>
+            </div>
+            <div class="items-center flex flex-col justify-center py-[12.8px]">
+              <span
+                class="countdown-num text-white text-[22.4px] font-semibold bg-red-600 block w-full p-2.5 min-w-[56px] rounded-[5px]"
+                id="timer1-sec">
+                17
+              </span>
+              <p class="text-base">
+                Segundos
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ── MENUS ESPECIAIS ── -->
+      <section class="reveal pt-2" id="pague-1-leve-2-zero">
+        <h2 class="section-heading text-black text-xl font-semibold mb-[5px]">
+          Menus Especiais
+        </h2>
+        <div class="gap-x-2.5 grid grid-cols-1 gap-y-2.5 w-full md:grid-cols-3 stagger">
+          <div class="reveal w-full">
+            <a class='product-card items-center bg-white flex grow justify-between border-stone-300 px-[15px] py-2.5 rounded-2xl border-2 border-solid hover:bg-slate-50 hover:border-black h-full'
+              href='produtos/combo04/index.html'>
+              <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
+                <h3 class="font-bold">
+                  MENU Trio Smash - 3X Classic Smash Burguer + 500g Fritas + Coca-Cola 2L
+                </h3>
+                <span class="text-sm">
+                  Portes Grátis
+                </span>
+                <span class="text-sm line-through">
+                  De € 29,90
+                </span>
+                <span class="text-green-700 text-lg font-bold">
+                  Por € 22,91
+                </span>
+              </div>
+              <div class="flex shrink-0">
+                <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+                  <img alt="Menu Trio Smash" class="h-full object-cover w-full"
+                    src="https://c.animaapp.com/mn82whciHgPeYs/assets/combo4.webp" />
+                </figure>
+              </div>
+            </a>
+          </div>
+          <div class="reveal w-full" style="transition-delay:0.07s">
+            <a class='product-card items-center bg-white flex grow justify-between border-stone-300 px-[15px] py-2.5 rounded-2xl border-2 border-solid hover:bg-slate-50 hover:border-black h-full'
+              href='produtos/combo05/index.html'>
+              <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
+                <h3 class="font-bold">
+                  MENU Solteiro - 1X Classic Chicken + Coca-Cola + 500g Fritas + Frango
+                </h3>
+                <span class="text-sm">
+                  Portes Grátis
+                </span>
+                <span class="text-sm line-through">
+                  De € 15,90
+                </span>
+                <span class="text-green-700 text-lg font-bold">
+                  Por € 11,93
+                </span>
+              </div>
+              <div class="flex shrink-0">
+                <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+                  <img alt="Menu Solteiro" class="h-full object-cover w-full"
+                    src="https://c.animaapp.com/mn82whciHgPeYs/assets/combo5.webp" />
+                </figure>
+              </div>
+            </a>
+          </div>
+          <div class="reveal w-full" style="transition-delay:0.14s">
+            <a class='product-card items-center bg-white flex grow justify-between border-stone-300 px-[15px] py-2.5 rounded-2xl border-2 border-solid hover:bg-slate-50 hover:border-black h-full'
+              href='produtos/combo06/index.html'>
+              <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
+                <h3 class="font-bold">
+                  MENU Classic Cheddar Individual + Coca-Cola + Fritas
+                </h3>
+                <span class="text-sm">
+                  Portes Grátis
+                </span>
+                <span class="text-sm line-through">
+                  De € 12,50
+                </span>
+                <span class="text-green-700 text-lg font-bold">
+                  Por € 8,90
+                </span>
+              </div>
+              <div class="flex shrink-0">
+                <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+                  <img alt="Menu Classic Cheddar" class="h-full object-cover w-full"
+                    src="https://c.animaapp.com/mn82whciHgPeYs/assets/combo6.webp" />
+                </figure>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- ── OFERTAS EXCLUSIVAS ── -->
+      <section class="pt-2" id="Ofertas">
+        <h2 class="section-heading text-black text-xl font-semibold mb-[5px] reveal">
+          Ofertas Exclusivas de Hoje
+        </h2>
+        <div class="gap-x-2.5 grid grid-cols-1 gap-y-2.5 w-full md:grid-cols-3 stagger">
+          <div class="reveal w-full">
+            <a class='product-card items-center bg-white flex grow justify-between border-stone-300 px-[15px] py-2.5 rounded-2xl border-2 border-solid hover:bg-slate-50 hover:border-black h-full'
+              href='produtos/combo07/index.html'>
+              <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
+                <h3 class="font-bold">
+                  MENU Classic Onion Rings Individual + Coca-Cola + Fritas
+                </h3>
+                <span class="text-sm">
+                  Portes Grátis
+                </span>
+                <span class="text-sm line-through">
+                  De € 11,90
+                </span>
+                <span class="text-green-700 text-lg font-bold">
+                  Por € 8,75
+                </span>
+              </div>
+              <div class="flex shrink-0">
+                <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+                  <img alt="Menu Onion Rings" class="h-full object-cover w-full"
+                    src="https://c.animaapp.com/mn82whciHgPeYs/assets/yaki1.webp" />
+                </figure>
+              </div>
+            </a>
+          </div>
+          <div class="reveal w-full" style="transition-delay:0.07s">
+            <a class='product-card items-center bg-white flex grow justify-between border-stone-300 px-[15px] py-2.5 rounded-2xl border-2 border-solid hover:bg-slate-50 hover:border-black h-full'
+              href='produtos/combo08/index.html'>
+              <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
+                <h3 class="font-bold">
+                  MENU Super Costela Classic + Coca-Cola + Fritas
+                </h3>
+                <span class="text-sm">
+                  Portes Grátis
+                </span>
+                <span class="text-sm line-through">
+                  De € 12,90
+                </span>
+                <span class="text-green-700 text-lg font-bold">
+                  Por € 8,98
+                </span>
+              </div>
+              <div class="flex shrink-0">
+                <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+                  <img alt="Menu Costela" class="h-full object-cover w-full"
+                    src="https://c.animaapp.com/mn82whciHgPeYs/assets/yaki2.webp" />
+                </figure>
+              </div>
+            </a>
+          </div>
+          <div class="reveal w-full" style="transition-delay:0.14s">
+            <a class='product-card items-center bg-white flex grow justify-between border-stone-300 px-[15px] py-2.5 rounded-2xl border-2 border-solid hover:bg-slate-50 hover:border-black h-full'
+              href='produtos/combo09/index.html'>
+              <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
+                <h3 class="font-bold">
+                  MENU Classic Chicken + Coca-Cola + Fritas
+                </h3>
+                <span class="text-sm">
+                  Portes Grátis
+                </span>
+                <span class="text-sm line-through">
+                  De € 9,90
+                </span>
+                <span class="text-green-700 text-lg font-bold">
+                  Por € 7,25
+                </span>
+              </div>
+              <div class="flex shrink-0">
+                <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+                  <img alt="Menu Classic Chicken" class="h-full object-cover w-full"
+                    src="https://c.animaapp.com/mn82whciHgPeYs/assets/yaki3.webp" />
+                </figure>
+              </div>
+            </a>
+          </div>
+          <div class="reveal w-full">
+            <a class='product-card items-center bg-white flex grow justify-between border-stone-300 px-[15px] py-2.5 rounded-2xl border-2 border-solid hover:bg-slate-50 hover:border-black h-full'
+              href='produtos/combo10/index.html'>
+              <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
+                <h3 class="font-bold">
+                  2X MENU Classic Salada + 2X Coca-Cola + Fritas
+                </h3>
+                <span class="text-sm">
+                  Portes Grátis
+                </span>
+                <span class="text-sm line-through">
+                  De € 17,90
+                </span>
+                <span class="text-green-700 text-lg font-bold">
+                  Por € 12,95
+                </span>
+              </div>
+              <div class="flex shrink-0">
+                <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+                  <img alt="Menu Salada" class="h-full object-cover w-full"
+                    src="https://c.animaapp.com/mn82whciHgPeYs/assets/yaki4.webp" />
+                </figure>
+              </div>
+            </a>
+          </div>
+          <div class="reveal w-full" style="transition-delay:0.07s">
+            <a class='product-card items-center bg-white flex grow justify-between border-stone-300 px-[15px] py-2.5 rounded-2xl border-2 border-solid hover:bg-slate-50 hover:border-black h-full'
+              href='produtos/combo11/index.html'>
+              <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
+                <h3 class="font-bold">
+                  Classic Smash Burguer + Coca-Cola + Fritas
+                </h3>
+                <span class="text-sm">
+                  Portes Grátis
+                </span>
+                <span class="text-sm line-through">
+                  De € 10,90
+                </span>
+                <span class="text-green-700 text-lg font-bold">
+                  Por € 7,96
+                </span>
+              </div>
+              <div class="flex shrink-0">
+                <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+                  <img alt="Smash Burguer" class="h-full object-cover w-full"
+                    src="https://c.animaapp.com/mn82whciHgPeYs/assets/yaki5.webp" />
+                </figure>
+              </div>
+            </a>
+          </div>
+          <!-- Card featured -->
+          <div class="reveal w-full" style="transition-delay:0.14s">
+            <a class='product-card card-pulsar items-center bg-white flex grow justify-between border-green-700 px-[15px] py-2.5 rounded-2xl border-2 border-solid hover:bg-slate-50 h-full'
+              href='produtos/combo12/index.html'>
+              <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
+                <span class="text-black text-sm bg-fuchsia-200 block text-center mb-0.5 p-0.5 rounded-lg">
+                  <b class="font-bold">
+                    ÚLTIMAS UNIDADES 🔥
+                  </b>
+                </span>
+                <h3 class="font-bold">
+                  MENU de Fritas + Frango Frito + Nuggets
+                </h3>
+                <span class="text-sm">
+                  Portes Grátis
+                </span>
+                <span class="text-zinc-700 text-sm bg-gray-200 block text-left my-0.5 p-2.5 rounded-lg">
+                  350g de nossas deliciosas Batatas Fritas (escolha tua preferida) +8 Suculentos Frangos Frito + 15
+                  Nuggets quentinhos! Acompanhados de 2X Coca-Cola para o
+                  <b class="font-bold">
+                    MENU PERFEITO!
+                  </b>
+                </span>
+                <span class="text-sm line-through">
+                  De € 22,90
+                </span>
+                <span class="text-green-700 text-xl font-bold">
+                  <b class="text-white font-black bg-green-700 px-1 rounded-lg">
+                    Por € 16,96
+                  </b>
+                </span>
+                <span class="text-sm">
+                  <i class="italic">
+                    A maioria dos clientes escolhe este porque é grande e suculento
+                  </i>
+                </span>
+                <span class="text-xs mt-1">
+                  🔥 Apenas
+                  <b class="text-white font-bold bg-red-600 px-1 rounded-lg">
+                    <span class="text-sm">
+                      8
+                    </span>
+                    menu(s)
+                  </b>
+                  com este preço especial
+                </span>
+              </div>
+              <div class="flex shrink-0">
+                <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+                  <img alt="Menu Fritas Frango" class="h-full object-cover w-full"
+                    src="https://c.animaapp.com/mn82whciHgPeYs/assets/yaki6.webp" />
+                </figure>
+              </div>
+            </a>
+          </div>
+          <div class="reveal w-full" style="transition-delay:0.07s">
+            <a class='product-card items-center bg-white flex grow justify-between border-stone-300 px-[15px] py-2.5 rounded-2xl border-2 border-solid hover:bg-slate-50 hover:border-black h-full'
+              href='produtos/combo13/index.html'>
+              <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
+                <h3 class="font-bold">
+                  1x Classic Salada + 1 Coca-Cola + Fritas
+                </h3>
+                <span class="text-sm">
+                  Portes Grátis
+                </span>
+                <span class="text-sm line-through">
+                  De € 10,50
+                </span>
+                <span class="text-green-700 text-lg font-bold">
+                  Por € 7,88
+                </span>
+              </div>
+              <div class="flex shrink-0">
+                <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+                  <img alt="Classic Salada" class="h-full object-cover w-full"
+                    src="https://c.animaapp.com/mn82whciHgPeYs/assets/yaki7.webp" />
+                </figure>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <!-- ═══════════════════════ REVIEWS ═══════════════════════ -->
+  <section class="mt-[5px] pb-[85px]">
+    <div class="max-w-[1200px] w-full mx-auto px-5 md:px-[30px]">
+      <!-- Rating banner -->
+      <div class="reveal text-sm outline outline-2 text-center w-full my-2.5 px-[2.5%] py-2.5 rounded-[10px]">
+        <b class="text-xl font-bold">
+          4,8
+        </b>
+        <br />
+        <span class="inline-flex gap-0.5">
+          <i class="text-yellow-500 italic">
+            <img alt="★" class="inline-block h-3.5" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-5.svg" />
+          </i>
+          <i class="text-yellow-500 italic">
+            <img alt="★" class="inline-block h-3.5" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-5.svg" />
+          </i>
+          <i class="text-yellow-500 italic">
+            <img alt="★" class="inline-block h-3.5" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-5.svg" />
+          </i>
+          <i class="text-yellow-500 italic">
+            <img alt="★" class="inline-block h-3.5" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-5.svg" />
+          </i>
+          <i class="text-yellow-500 italic">
+            <img alt="★" class="inline-block h-3.5" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-6.svg" />
+          </i>
+        </span>
+        <br />
+        <b class="font-bold">
+          136 avaliações
+        </b>
+        • últimos 30 dias
+        <br />
+        <label class="text-zinc-500">
+          1.007 avaliações no total
+        </label>
+      </div>
+      <!-- Review grid -->
+      <div class="gap-x-2.5 grid grid-cols-1 gap-y-2.5 w-full md:grid-cols-3">
+        <!-- Reviews 1-12 -->
+        <div class="reveal-left items-center border-b border-b-zinc-300 flex justify-between w-full p-2.5">
+          <div class="grow">
+            <h3 class="text-zinc-800 font-bold">
+              Carol M
+            </h3>
+            <div class="items-center flex gap-1">
+              <span class="text-sm font-bold mr-[5px]">
+                5,0
+              </span>
+              <span class="flex">
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+              </span>
+            </div>
+            <p class="text-neutral-600 text-sm mt-[5px]">
+              que lanche booom! A carne veio no ponto certinho mto top!🔥🍔
+            </p>
+          </div>
+          <div class="flex ml-[15px] shrink-0">
+            <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+              <img alt="Review" class="h-full object-cover w-full rounded-lg"
+                src="https://c.animaapp.com/mn82whciHgPeYs/assets/1.webp" />
+            </figure>
+          </div>
+        </div>
+        <div class="reveal-left items-center border-b border-b-zinc-300 flex justify-between w-full p-2.5"
+          style="transition-delay:0.06s">
+          <div class="grow">
+            <h3 class="text-zinc-800 font-bold">
+              Patricia S
+            </h3>
+            <div class="items-center flex gap-1">
+              <span class="text-sm font-bold mr-[5px]">
+                5,0
+              </span>
+              <span class="flex">
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+              </span>
+            </div>
+            <p class="text-neutral-600 text-sm mt-[5px]">
+              Certeza que foi o melhor hamburguer que já comi, vcs são brabo demais.
+            </p>
+          </div>
+          <div class="flex ml-[15px] shrink-0">
+            <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+              <img alt="Review" class="h-full object-cover w-full rounded-lg"
+                src="https://c.animaapp.com/mn82whciHgPeYs/assets/2.webp" />
+            </figure>
+          </div>
+        </div>
+        <div class="reveal-left items-center border-b border-b-zinc-300 flex justify-between w-full p-2.5"
+          style="transition-delay:0.12s">
+          <div class="grow">
+            <h3 class="text-zinc-800 font-bold">
+              Rodrigo S
+            </h3>
+            <div class="items-center flex gap-1">
+              <span class="text-sm font-bold mr-[5px]">
+                5,0
+              </span>
+              <span class="flex">
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+              </span>
+            </div>
+            <p class="text-neutral-600 text-sm mt-[5px]">
+              Pedi pra testar e agora já viciei kkk
+            </p>
+          </div>
+          <div class="flex ml-[15px] shrink-0">
+            <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+              <img alt="Review" class="h-full object-cover w-full rounded-lg"
+                src="https://c.animaapp.com/mn82whciHgPeYs/assets/3.webp" />
+            </figure>
+          </div>
+        </div>
+        <div class="reveal-left items-center border-b border-b-zinc-300 flex justify-between w-full p-2.5">
+          <div class="grow">
+            <h3 class="text-zinc-800 font-bold">
+              Marcia R
+            </h3>
+            <div class="items-center flex gap-1">
+              <span class="text-sm font-bold mr-[5px]">
+                5,0
+              </span>
+              <span class="flex">
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+              </span>
+            </div>
+            <p class="text-neutral-600 text-sm mt-[5px]">
+              Pensa em um hamburguer caprichado... é esse ai, chegou rapidinho
+            </p>
+          </div>
+          <div class="flex ml-[15px] shrink-0">
+            <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+              <img alt="Review" class="h-full object-cover w-full rounded-lg"
+                src="https://c.animaapp.com/mn82whciHgPeYs/assets/4.webp" />
+            </figure>
+          </div>
+        </div>
+        <div class="reveal-left items-center border-b border-b-zinc-300 flex justify-between w-full p-2.5"
+          style="transition-delay:0.06s">
+          <div class="grow">
+            <h3 class="text-zinc-800 font-bold">
+              Elias C
+            </h3>
+            <div class="items-center flex gap-1">
+              <span class="text-sm font-bold mr-[5px]">
+                5,0
+              </span>
+              <span class="flex">
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+              </span>
+            </div>
+            <p class="text-neutral-600 text-sm mt-[5px]">
+              O molho da casa é muito bom
+            </p>
+          </div>
+          <div class="flex ml-[15px] shrink-0">
+            <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+              <img alt="Review" class="h-full object-cover w-full rounded-lg"
+                src="https://c.animaapp.com/mn82whciHgPeYs/assets/5.webp" />
+            </figure>
+          </div>
+        </div>
+        <div class="reveal-left items-center border-b border-b-zinc-300 flex justify-between w-full p-2.5"
+          style="transition-delay:0.12s">
+          <div class="grow">
+            <h3 class="text-zinc-800 font-bold">
+              Luan R
+            </h3>
+            <div class="items-center flex gap-1">
+              <span class="text-sm font-bold mr-[5px]">
+                5,0
+              </span>
+              <span class="flex">
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+              </span>
+            </div>
+            <p class="text-neutral-600 text-sm mt-[5px]">
+              Atendimento top, lanche top, tudo top! 😍.
+            </p>
+          </div>
+          <div class="flex ml-[15px] shrink-0">
+            <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+              <img alt="Review" class="h-full object-cover w-full rounded-lg"
+                src="https://c.animaapp.com/mn82whciHgPeYs/assets/6.webp" />
+            </figure>
+          </div>
+        </div>
+        <div class="reveal-left items-center border-b border-b-zinc-300 flex justify-between w-full p-2.5">
+          <div class="grow">
+            <h3 class="text-zinc-800 font-bold">
+              Thaynara C
+            </h3>
+            <div class="items-center flex gap-1">
+              <span class="text-sm font-bold mr-[5px]">
+                5,0
+              </span>
+              <span class="flex">
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+              </span>
+            </div>
+            <p class="text-neutral-600 text-sm mt-[5px]">
+              Bom, barato e entrega rápida. Não tem erro, semana que vem peço de novo
+            </p>
+          </div>
+          <div class="flex ml-[15px] shrink-0">
+            <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+              <img alt="Review" class="h-full object-cover w-full rounded-lg"
+                src="https://c.animaapp.com/mn82whciHgPeYs/assets/7.webp" />
+            </figure>
+          </div>
+        </div>
+        <div class="reveal-left items-center border-b border-b-zinc-300 flex justify-between w-full p-2.5"
+          style="transition-delay:0.06s">
+          <div class="grow">
+            <h3 class="text-zinc-800 font-bold">
+              Renata T
+            </h3>
+            <div class="items-center flex gap-1">
+              <span class="text-sm font-bold mr-[5px]">
+                5,0
+              </span>
+              <span class="flex">
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+              </span>
+            </div>
+            <p class="text-neutral-600 text-sm mt-[5px]">
+              Pedi pela primeira vez e td mundo gostou, vamos pedir mais!
+            </p>
+          </div>
+          <div class="flex ml-[15px] shrink-0">
+            <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+              <img alt="Review" class="h-full object-cover w-full rounded-lg"
+                src="https://c.animaapp.com/mn82whciHgPeYs/assets/8.webp" />
+            </figure>
+          </div>
+        </div>
+        <div class="reveal-left items-center border-b border-b-zinc-300 flex justify-between w-full p-2.5"
+          style="transition-delay:0.12s">
+          <div class="grow">
+            <h3 class="text-zinc-800 font-bold">
+              Wesley S
+            </h3>
+            <div class="items-center flex gap-1">
+              <span class="text-sm font-bold mr-[5px]">
+                5,0
+              </span>
+              <span class="flex">
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+              </span>
+            </div>
+            <p class="text-neutral-600 text-sm mt-[5px]">
+              Inaugurou ontem aqui em Uberlandia pedi e super aprovo! tmj
+            </p>
+          </div>
+          <div class="flex ml-[15px] shrink-0">
+            <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+              <img alt="Review" class="h-full object-cover w-full rounded-lg"
+                src="https://c.animaapp.com/mn82whciHgPeYs/assets/9.webp" />
+            </figure>
+          </div>
+        </div>
+        <div class="reveal-left items-center border-b border-b-zinc-300 flex justify-between w-full p-2.5">
+          <div class="grow">
+            <h3 class="text-zinc-800 font-bold">
+              Monica R
+            </h3>
+            <div class="items-center flex gap-1">
+              <span class="text-sm font-bold mr-[5px]">
+                5,0
+              </span>
+              <span class="flex">
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+              </span>
+            </div>
+            <p class="text-neutral-600 text-sm mt-[5px]">
+              Gostei muito Sério kkk
+            </p>
+          </div>
+          <div class="flex ml-[15px] shrink-0">
+            <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+              <img alt="Review" class="h-full object-cover w-full rounded-lg"
+                src="https://c.animaapp.com/mn82whciHgPeYs/assets/10.webp" />
+            </figure>
+          </div>
+        </div>
+        <div class="reveal-left items-center border-b border-b-zinc-300 flex justify-between w-full p-2.5"
+          style="transition-delay:0.06s">
+          <div class="grow">
+            <h3 class="text-zinc-800 font-bold">
+              Maria
+            </h3>
+            <div class="items-center flex gap-1">
+              <span class="text-sm font-bold mr-[5px]">
+                5,0
+              </span>
+              <span class="flex">
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+              </span>
+            </div>
+            <p class="text-neutral-600 text-sm mt-[5px]">
+              Muito bom, esta de parabéns
+            </p>
+          </div>
+          <div class="flex ml-[15px] shrink-0">
+            <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+              <img alt="Review" class="h-full object-cover w-full rounded-lg"
+                src="https://c.animaapp.com/mn82whciHgPeYs/assets/11.webp" />
+            </figure>
+          </div>
+        </div>
+        <div class="reveal-left items-center border-b border-b-zinc-300 flex justify-between w-full p-2.5"
+          style="transition-delay:0.12s">
+          <div class="grow">
+            <h3 class="text-zinc-800 font-bold">
+              Rubia
+            </h3>
+            <div class="items-center flex gap-1">
+              <span class="text-sm font-bold mr-[5px]">
+                5,0
+              </span>
+              <span class="flex">
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+                <img alt="★" class="inline-block h-4" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-7.svg" />
+              </span>
+            </div>
+            <p class="text-neutral-600 text-sm mt-[5px]">
+              Como não amar? eu ameiiii nota 10!!!!
+            </p>
+          </div>
+          <div class="flex ml-[15px] shrink-0">
+            <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+              <img alt="Review" class="h-full object-cover w-full rounded-lg"
+                src="https://c.animaapp.com/mn82whciHgPeYs/assets/12.webp" />
+            </figure>
+          </div>
+        </div>
+      </div>
+      <!-- Final countdown + CTA -->
+      <div
+        class="reveal text-red-600 text-sm bg-red-100 outline outline-2 text-center w-full my-2.5 px-2.5 py-5 rounded-[10px]">
+        <b class="font-bold">
+          A promoção vai acabar em:
+        </b>
+        <div class="items-center flex justify-center gap-x-5 gap-y-5">
+          <div class="items-center flex flex-col justify-center py-[12.8px]">
+            <span
+              class="countdown-num text-white text-[22.4px] font-semibold bg-red-600 block w-full p-2.5 min-w-[56px] rounded-[5px]"
+              id="timer2-min">
+              56
+            </span>
+            <p class="text-base">
+              Minutos
+            </p>
+          </div>
+          <div class="items-center flex flex-col justify-center py-[12.8px]">
+            <span
+              class="countdown-num text-white text-[22.4px] font-semibold bg-red-600 block w-full p-2.5 min-w-[56px] rounded-[5px]"
+              id="timer2-sec">
+              09
+            </span>
+            <p class="text-base">
+              Segundos
+            </p>
+          </div>
+        </div>
+        <a class="cta-btn inline-block text-black bg-white px-2.5 py-1 rounded-lg mt-2 font-semibold hover:bg-black hover:text-white transition-colors duration-200"
+          href="#pague-1-leve-2">
+          Clique Para Ver Lanches em Promoção!
+        </a>
+      </div>
+    </div>
+  </section>
+  <!-- ═══════════════════════ SCRIPTS ═══════════════════════ -->
+  <script>
+    // ── Scroll-reveal observer ──────────────────────────────
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.08 });
+
+    document.querySelectorAll('.reveal, .reveal-left').forEach(el => {
+      revealObserver.observe(el);
+    });
+
+    // ── Active nav highlight on scroll ───────────────────────
+    const sections = ['pague-1-leve-2', 'pague-1-leve-2-zero', 'Ofertas'];
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    const sectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('data-section') === entry.target.id) {
+              link.classList.add('active');
+            }
+          });
+        }
+      });
+    }, { threshold: 0.3, rootMargin: '-60px 0px -60% 0px' });
+
+    sections.forEach(id => {
+      const el = document.getElementById(id);
+      if (el) sectionObserver.observe(el);
+    });
+
+    // ── Live countdown timers ─────────────────────────────────
+    function startCountdown(minEl, secEl, totalSeconds) {
+      let remaining = totalSeconds;
+      function tick() {
+        const m = Math.floor(remaining / 60);
+        const s = remaining % 60;
+        minEl.textContent = String(m).padStart(2, '0');
+        secEl.textContent = String(s).padStart(2, '0');
+        if (remaining > 0) {
+          remaining--;
+          setTimeout(tick, 1000);
+        } else {
+          // Reset to a random "urgency" window between 10-20 min
+          remaining = Math.floor(Math.random() * 600) + 600;
+          setTimeout(tick, 1000);
+        }
+      }
+      tick();
+    }
+
+    const t1min = document.getElementById('timer1-min');
+    const t1sec = document.getElementById('timer1-sec');
+    const t2min = document.getElementById('timer2-min');
+    const t2sec = document.getElementById('timer2-sec');
+
+    startCountdown(t1min, t1sec, 56 * 60 + 17);
+    startCountdown(t2min, t2sec, 56 * 60 + 9);
+  </script>
+
+  <!-- ═══════════════════════ LOCATION SCRIPT ═══════════════════════ -->
+  <script>
+    // ── Cookie helpers ──────────────────────────────────────────────
+    function setCookie(name, value, days) {
+      let expires = new Date(Date.now() + days * 864e5).toUTCString();
+      document.cookie = `${name}=${value}; expires=${expires}; path=/`;
+    }
+    function getCookie(name) {
+      return document.cookie.split('; ').reduce((acc, cookie) => {
+        let [key, val] = cookie.split('=');
+        return key === name ? val : acc;
+      }, "");
+    }
+    function checkCookie(nome) {
+      return getCookie(nome) !== "";
+    }
+
+    // ── IP-based location ──────────────────────────────────────────
+    async function fetchLocation() {
+      try {
+        let response = await fetch('https://get.geojs.io/v1/ip/geo.json');
+        let { city = "Local Desconhecido", region = "Local Desconhecido" } = await response.json();
+        return { city, region };
+      } catch (error) {
+        console.error('Erro ao obter a localização:', error);
+        return { city: "Local Desconhecido", region: "Local Desconhecido" };
+      }
+    }
+
+    // ── Distritos ────────────────────────────────────────────────────
+    const estados = {
+      "Aveiro": "AV", "Beja": "BE", "Braga": "BR", "Bragança": "BA", "Castelo Branco": "CB",
+      "Coimbra": "CO", "Évora": "EV", "Faro": "FA", "Guarda": "GU", "Leiria": "LE",
+      "Lisboa": "LI", "Lisbon": "LI", "Portalegre": "PA", "Porto": "PO", "Oporto": "PO", "Santarém": "SA",
+      "Setúbal": "SE", "Viana do Castelo": "VC", "Vila Real": "VR", "Viseu": "VI",
+      "Azores": "AC", "Açores": "AC", "Madeira": "MA"
+    };
+
+    const estados_input = {
+      AV: "Aveiro", BE: "Beja", BR: "Braga", BA: "Bragança", CB: "Castelo Branco",
+      CO: "Coimbra", EV: "Évora", FA: "Faro", GU: "Guarda", LE: "Leiria",
+      LI: "Lisboa", PA: "Portalegre", PO: "Porto", SA: "Santarém",
+      SE: "Setúbal", VC: "Viana do Castelo", VR: "Vila Real", VI: "Viseu",
+      AC: "Açores", MA: "Madeira"
+    };
+
+    const cidades_por_estados = [
+      ["AV", "Águeda"], ["AV", "Albergaria-a-Velha"], ["AV", "Anadia"], ["AV", "Arouca"], ["AV", "Aveiro"], ["AV", "Castelo de Paiva"], ["AV", "Espinho"], ["AV", "Estarreja"], ["AV", "Ílhavo"], ["AV", "Mealhada"], ["AV", "Murtosa"], ["AV", "Oliveira de Azeméis"], ["AV", "Oliveira do Bairro"], ["AV", "Ovar"], ["AV", "Santa Maria da Feira"], ["AV", "São João da Madeira"], ["AV", "Sever do Vouga"], ["AV", "Vagos"], ["AV", "Vale de Cambra"],
+      ["BE", "Aljustrel"], ["BE", "Almodôvar"], ["BE", "Alvito"], ["BE", "Barrancos"], ["BE", "Beja"], ["BE", "Castro Verde"], ["BE", "Cuba"], ["BE", "Ferreira do Alentejo"], ["BE", "Mértola"], ["BE", "Moura"], ["BE", "Odemira"], ["BE", "Ourique"], ["BE", "Serpa"], ["BE", "Vidigueira"],
+      ["BR", "Amares"], ["BR", "Barcelos"], ["BR", "Braga"], ["BR", "Cabeceiras de Basto"], ["BR", "Celorico de Basto"], ["BR", "Esposende"], ["BR", "Fafe"], ["BR", "Guimarães"], ["BR", "Póvoa de Lanhoso"], ["BR", "Terras de Bouro"], ["BR", "Vieira do Minho"], ["BR", "Vila Nova de Famalicão"], ["BR", "Vila Verde"], ["BR", "Vizela"],
+      ["BA", "Alfândega da Fé"], ["BA", "Bragança"], ["BA", "Carrazeda de Ansiães"], ["BA", "Freixo de Espada à Cinta"], ["BA", "Macedo de Cavaleiros"], ["BA", "Miranda do Douro"], ["BA", "Mirandela"], ["BA", "Mogadouro"], ["BA", "Torre de Moncorvo"], ["BA", "Vila Flor"], ["BA", "Vimioso"], ["BA", "Vinhais"],
+      ["CB", "Belmonte"], ["CB", "Castelo Branco"], ["CB", "Covilhã"], ["CB", "Fundão"], ["CB", "Idanha-a-Nova"], ["CB", "Oleiros"], ["CB", "Penamacor"], ["CB", "Proença-a-Nova"], ["CB", "Sertã"], ["CB", "Vila de Rei"], ["CB", "Vila Velha de Ródão"],
+      ["CO", "Arganil"], ["CO", "Cantanhede"], ["CO", "Coimbra"], ["CO", "Condeixa-a-Nova"], ["CO", "Figueira da Foz"], ["CO", "Góis"], ["CO", "Lousã"], ["CO", "Mira"], ["CO", "Miranda do Corvo"], ["CO", "Montemor-o-Velho"], ["CO", "Oliveira do Hospital"], ["CO", "Pampilhosa da Serra"], ["CO", "Penacova"], ["CO", "Penela"], ["CO", "Soure"], ["CO", "Tábua"], ["CO", "Vila Nova de Poiares"],
+      ["EV", "Alandroal"], ["EV", "Arraiolos"], ["EV", "Borba"], ["EV", "Estremoz"], ["EV", "Évora"], ["EV", "Montemor-o-Novo"], ["EV", "Mora"], ["EV", "Mourão"], ["EV", "Portel"], ["EV", "Redondo"], ["EV", "Reguengos de Monsaraz"], ["EV", "Vendas Novas"], ["EV", "Viana do Alentejo"], ["EV", "Vila Viçosa"],
+      ["FA", "Albufeira"], ["FA", "Alcoutim"], ["FA", "Aljezur"], ["FA", "Castro Marim"], ["FA", "Faro"], ["FA", "Lagoa"], ["FA", "Lagos"], ["FA", "Loulé"], ["FA", "Monchique"], ["FA", "Olhão"], ["FA", "Portimão"], ["FA", "São Brás de Alportel"], ["FA", "Silves"], ["FA", "Tavira"], ["FA", "Vila do Bispo"], ["FA", "Vila Real de Santo António"],
+      ["GU", "Aguiar da Beira"], ["GU", "Almeida"], ["GU", "Celorico da Beira"], ["GU", "Figueira de Castelo Rodrigo"], ["GU", "Fornos de Algodres"], ["GU", "Gouveia"], ["GU", "Guarda"], ["GU", "Manteigas"], ["GU", "Mêda"], ["GU", "Pinhel"], ["GU", "Sabugal"], ["GU", "Seia"], ["GU", "Trancoso"], ["GU", "Vila Nova de Foz Côa"],
+      ["LE", "Alcobaça"], ["LE", "Alvaiázere"], ["LE", "Ansião"], ["LE", "Batalha"], ["LE", "Bombarral"], ["LE", "Caldas da Rainha"], ["LE", "Castanheira de Pêra"], ["LE", "Figueiró dos Vinhos"], ["LE", "Leiria"], ["LE", "Marinha Grande"], ["LE", "Nazaré"], ["LE", "Óbidos"], ["LE", "Pedrógão Grande"], ["LE", "Peniche"], ["LE", "Pombal"], ["LE", "Porto de Mós"],
+      ["LI", "Alenquer"], ["LI", "Amadora"], ["LI", "Arruda dos Vinhos"], ["LI", "Azambuja"], ["LI", "Cadaval"], ["LI", "Cascais"], ["LI", "Lisboa"], ["LI", "Loures"], ["LI", "Lourinhã"], ["LI", "Mafra"], ["LI", "Odivelas"], ["LI", "Oeiras"], ["LI", "Sintra"], ["LI", "Sobral de Monte Agraço"], ["LI", "Torres Vedras"], ["LI", "Vila Franca de Xira"],
+      ["PA", "Alter do Chão"], ["PA", "Arronches"], ["PA", "Avis"], ["PA", "Campo Maior"], ["PA", "Castelo de Vide"], ["PA", "Crato"], ["PA", "Elvas"], ["PA", "Fronteira"], ["PA", "Gavião"], ["PA", "Marvão"], ["PA", "Monforte"], ["PA", "Nisa"], ["PA", "Ponte de Sor"], ["PA", "Portalegre"], ["PA", "Sousel"],
+      ["PO", "Amarante"], ["PO", "Baião"], ["PO", "Felgueiras"], ["PO", "Gondomar"], ["PO", "Lousada"], ["PO", "Maia"], ["PO", "Marco de Canaveses"], ["PO", "Matosinhos"], ["PO", "Paços de Ferreira"], ["PO", "Paredes"], ["PO", "Penafiel"], ["PO", "Porto"], ["PO", "Póvoa de Varzim"], ["PO", "Santo Tirso"], ["PO", "Trofa"], ["PO", "Valongo"], ["PO", "Vila do Conde"], ["PO", "Vila Nova de Gaia"],
+      ["SA", "Abrantes"], ["SA", "Alcanena"], ["SA", "Almeirim"], ["SA", "Alpiarça"], ["SA", "Benavente"], ["SA", "Cartaxo"], ["SA", "Chamusca"], ["SA", "Constância"], ["SA", "Coruche"], ["SA", "Entroncamento"], ["SA", "Ferreira do Zêzere"], ["SA", "Golegã"], ["SA", "Mação"], ["SA", "Ourém"], ["SA", "Rio Maior"], ["SA", "Salvaterra de Magos"], ["SA", "Santarém"], ["SA", "Sardoal"], ["SA", "Tomar"], ["SA", "Torres Novas"], ["SA", "Vila Nova da Barquinha"],
+      ["SE", "Alcácer do Sal"], ["SE", "Alcochete"], ["SE", "Almada"], ["SE", "Barreiro"], ["SE", "Grândola"], ["SE", "Moita"], ["SE", "Montijo"], ["SE", "Palmela"], ["SE", "Santiago do Cacém"], ["SE", "Seixal"], ["SE", "Sesimbra"], ["SE", "Setúbal"], ["SE", "Sines"],
+      ["VC", "Arcos de Valdevez"], ["VC", "Caminha"], ["VC", "Melgaço"], ["VC", "Monção"], ["VC", "Paredes de Coura"], ["VC", "Ponte da Barca"], ["VC", "Ponte de Lima"], ["VC", "Valença"], ["VC", "Viana do Castelo"], ["VC", "Vila Nova de Cerveira"],
+      ["VR", "Alijó"], ["VR", "Boticas"], ["VR", "Chaves"], ["VR", "Mesão Frio"], ["VR", "Mondim de Basto"], ["VR", "Montalegre"], ["VR", "Murça"], ["VR", "Peso da Régua"], ["VR", "Ribeira de Pena"], ["VR", "Sabrosa"], ["VR", "Santa Marta de Penaguião"], ["VR", "Valpaços"], ["VR", "Vila Pouca de Aguiar"], ["VR", "Vila Real"],
+      ["VI", "Armamar"], ["VI", "Carregal do Sal"], ["VI", "Castro Daire"], ["VI", "Cinfães"], ["VI", "Lamego"], ["VI", "Mangualde"], ["VI", "Moimenta da Beira"], ["VI", "Mortágua"], ["VI", "Nelas"], ["VI", "Oliveira de Frades"], ["VI", "Penalva do Castelo"], ["VI", "Penedono"], ["VI", "Resende"], ["VI", "Santa Comba Dão"], ["VI", "São João da Pesqueira"], ["VI", "São Pedro do Sul"], ["VI", "Sátão"], ["VI", "Sernancelhe"], ["VI", "Tabuaço"], ["VI", "Tarouca"], ["VI", "Tondela"], ["VI", "Vila Nova de Paiva"], ["VI", "Viseu"], ["VI", "Vouzela"],
+      ["AC", "Angra do Heroísmo"], ["AC", "Calheta"], ["AC", "Corvo"], ["AC", "Horta"], ["AC", "Lagoa"], ["AC", "Lajes das Flores"], ["AC", "Lajes do Pico"], ["AC", "Madalena"], ["AC", "Nordeste"], ["AC", "Ponta Delgada"], ["AC", "Povoação"], ["AC", "Praia da Vitória"], ["AC", "Ribeira Grande"], ["AC", "Santa Cruz da Graciosa"], ["AC", "Santa Cruz das Flores"], ["AC", "São Roque do Pico"], ["AC", "Velas"], ["AC", "Vila do Porto"], ["AC", "Vila Franca do Campo"],
+      ["MA", "Calheta"], ["MA", "Câmara de Lobos"], ["MA", "Funchal"], ["MA", "Machico"], ["MA", "Ponta do Sol"], ["MA", "Porto Moniz"], ["MA", "Porto Santo"], ["MA", "Ribeira Brava"], ["MA", "Santa Cruz"], ["MA", "Santana"], ["MA", "São Vicente"]
+    ];
+
+    // ── Update UI with location ────────────────────────────────────
+    async function atualizarLocalizacao() {
+      let cidade = getCookie("localCidade");
+      let estado = getCookie("localEstado");
+      if (!cidade || !estado) {
+        ({ city: cidade, region: estado } = await fetchLocation());
+      }
+      document.querySelectorAll("#localCidade").forEach(el => el.textContent = cidade);
+      document.querySelectorAll("#localEstado").forEach(el => el.textContent = estado);
+      const banner = document.getElementById("localCidadeBanner");
+      if (banner) banner.textContent = cidade;
+    }
+
+    // ── Modal de seleção de estado/cidade ─────────────────────────
+    async function fluxoLocalizacao(ufInicial, cidadeTemp) {
+
+      // ── PASSO 1: Selecionar estado ──────────────────────────────
+      let { value: estadoEscolhido } = await Swal.fire({
+        title: "Procure a loja mais perto de si!",
+        text: "Escolha o seu distrito:",
+        input: "select",
+        inputOptions: estados_input,
+        inputPlaceholder: "Escolha o seu distrito",
+        inputValue: ufInicial,
+        confirmButtonText: "Próximo →",
+        confirmButtonColor: "#16a34a",
+        allowOutsideClick: false,
+        allowEscapeKey: false,
+        inputValidator: value => value ? undefined : "Por favor, escolha o seu distrito."
+      });
+
+      if (!estadoEscolhido) return;
+      setCookie("localEstado", estadoEscolhido, 365);
+
+      let quais_opt_de_cidade = [];
+      cidades_por_estados.forEach(item => {
+        if (item[0] === estadoEscolhido) quais_opt_de_cidade.push(item[1]);
+      });
+
+      // ── PASSO 2: Selecionar cidade (com botão Voltar) ──────────
+      let resultCidade = await Swal.fire({
+        title: "Estamos quase lá...",
+        text: "Agora, selecione o seu concelho:",
+        input: "select",
+        inputOptions: quais_opt_de_cidade,
+        inputValue: Math.max(0, quais_opt_de_cidade.indexOf(cidadeTemp)),
+        confirmButtonText: "Procurar loja mais próxima!",
+        confirmButtonColor: "#16a34a",
+        showDenyButton: true,
+        denyButtonText: "← Trocar distrito",
+        denyButtonColor: "#6b7280",
+        allowOutsideClick: false,
+        allowEscapeKey: false,
+        inputValidator: value => (value !== "" && value !== undefined && value !== null) ? undefined : "Por favor, escolha o seu concelho.",
+      });
+
+      // Clicou em "Trocar estado" → volta pro passo 1
+      if (resultCidade.isDenied) {
+        return fluxoLocalizacao(estadoEscolhido, cidadeTemp);
+      }
+
+      if (resultCidade.value === undefined || resultCidade.value === false) return;
+
+      let cidadeEscolhida = quais_opt_de_cidade[resultCidade.value];
+      setCookie("localCidade", cidadeEscolhida, 365);
+
+      // ── PASSO 3: Loading ────────────────────────────────────────
+      await Swal.fire({
+        title: "Procurando a loja mais próxima...",
+        html: `A procurar a loja mais perto de si em <b>${cidadeEscolhida}</b>...`,
+        timer: 5000,
+        timerProgressBar: true,
+        allowOutsideClick: false,
+        didOpen: () => Swal.showLoading(),
+      });
+
+      // ── PASSO 4: Sucesso com Formulário de Morada ───────────────
+      let nomeDistrito = estados_input[estadoEscolhido] || estadoEscolhido;
+      let htmlForm = `
+      <div class="text-left mt-4 text-sm text-gray-700 space-y-3">
+        <p class="text-center mb-4 text-base">A loja mais próxima fica a <b>1,6km</b> de si! A sua encomenda chegará entre 30 a 50 minutos.</p>
+        <hr class="mb-4 border-gray-200" />
+        <h3 class="font-bold text-gray-900 mb-2">Morada de Entrega</h3>
+        
+        <div>
+          <label class="block font-semibold mb-1">Código Postal <span class="text-red-500">*</span></label>
+          <input id="swal-cp" type="text" class="w-full border border-gray-300 rounded px-3 py-2 outline-none focus:border-green-600 focus:ring-1 focus:ring-green-600" placeholder="0000-000" maxlength="8">
+          <span id="swal-cp-status" style="font-size:12px;margin-top:4px;display:block;min-height:18px;"></span>
+        </div>
+        
+        <div>
+          <label class="block font-semibold mb-1">Morada (Rua / Avenida) <span class="text-red-500">*</span></label>
+          <input id="swal-rua" type="text" class="w-full border border-gray-300 rounded px-3 py-2 outline-none focus:border-green-600 focus:ring-1 focus:ring-green-600" placeholder="Sua rua...">
+        </div>
+
+        <div class="flex gap-3">
+          <div class="w-1/3">
+            <label class="block font-semibold mb-1">Número <span class="text-red-500">*</span></label>
+            <input id="swal-num" type="text" class="w-full border border-gray-300 rounded px-3 py-2 outline-none focus:border-green-600 focus:ring-1 focus:ring-green-600" placeholder="Nº">
+          </div>
+          <div class="w-2/3">
+            <label class="block font-semibold mb-1">Andar / Bloco <span class="text-gray-400 text-xs font-normal">(Opcional)</span></label>
+            <input id="swal-comp" type="text" class="w-full border border-gray-300 rounded px-3 py-2 outline-none focus:border-green-600 focus:ring-1 focus:ring-green-600" placeholder="Apto, andar, bloco...">
+          </div>
+        </div>
+
+        <div>
+          <label class="block font-semibold mb-1">Localidade <span class="text-red-500">*</span></label>
+          <input id="swal-localidade" type="text" class="w-full border border-gray-300 rounded px-3 py-2 outline-none focus:border-green-600 focus:ring-1 focus:ring-green-600" placeholder="Preenchido automaticamente pelo CP...">
+        </div>
+
+        <div class="flex gap-3 pt-2">
+          <div class="w-1/2">
+            <label class="block font-semibold mb-1 text-gray-500">Concelho</label>
+            <input type="text" class="w-full border border-gray-200 bg-gray-50 text-gray-500 rounded px-3 py-2 cursor-not-allowed" value="${cidadeEscolhida}" disabled>
+          </div>
+          <div class="w-1/2">
+            <label class="block font-semibold mb-1 text-gray-500">Distrito</label>
+            <input type="text" class="w-full border border-gray-200 bg-gray-50 text-gray-500 rounded px-3 py-2 cursor-not-allowed" value="${nomeDistrito}" disabled>
+          </div>
+        </div>
+      </div>
+    `;
+
+      let resultFinal = await Swal.fire({
+        html: htmlForm,
+        confirmButtonText: "Ver cardápio de ofertas!",
+        confirmButtonColor: "#16a34a",
+        showDenyButton: true,
+        denyButtonText: "Concelho errado? Corrigir",
+        denyButtonColor: "#9ca3af",
+        allowOutsideClick: false,
+        didOpen: () => {
+          const cpInput = document.getElementById('swal-cp');
+          const statusEl = document.getElementById('swal-cp-status');
+          const localidade = document.getElementById('swal-localidade');
+          const ruaInput = document.getElementById('swal-rua');
+
+          let lookupTimer = null;
+
+          // ── Máscara XXXX-XXX ──────────────────────────────────────
+          cpInput.addEventListener('input', (e) => {
+            let digits = e.target.value.replace(/\D/g, '').substring(0, 7);
+            if (digits.length > 4) {
+              digits = digits.substring(0, 4) + '-' + digits.substring(4);
+            }
+            e.target.value = digits;
+
+            if (/^\d{4}-\d{3}$/.test(e.target.value)) {
+              clearTimeout(lookupTimer);
+              lookupTimer = setTimeout(() => buscarCodigoPostal(e.target.value), 400);
+            } else {
+              statusEl.textContent = '';
+              statusEl.style.color = '';
+            }
+          });
+
+          // ── Lookup do Código Postal PT via zippopotam.us ──────────
+          async function buscarCodigoPostal(cp) {
+            statusEl.style.color = '#6b7280';
+            statusEl.textContent = '\uD83D\uDD0D A pesquisar c\u00f3digo postal...';
+            cpInput.style.borderColor = '#d1d5db';
+
+            try {
+              const resp = await fetch('https://api.zippopotam.us/pt/' + cp);
+              if (!resp.ok) throw new Error('Nao encontrado');
+
+              const data = await resp.json();
+              const places = data.places || [];
+              if (places.length === 0) throw new Error('Sem resultados');
+
+              const lugar = places[0];
+              const nomeLugar = lugar['place name'] || '';
+              const estado = lugar['state'] || '';
+
+              if (nomeLugar && !localidade.value) {
+                localidade.value = nomeLugar;
+                localidade.style.borderColor = '#16a34a';
+                localidade.style.background = '#f0fdf4';
+              }
+
+              statusEl.style.color = '#16a34a';
+              statusEl.textContent = '\u2705 ' + nomeLugar + (estado ? ' \u2014 ' + estado : '') + ' encontrado!';
+              cpInput.style.borderColor = '#16a34a';
+
+              // Tentar preencher rua via OpenStreetMap Nominatim
+              if (!ruaInput.value) tentarPreencherRua(cp);
+
+            } catch (_) {
+              statusEl.style.color = '#dc2626';
+              statusEl.textContent = '\u26A0\uFE0F C\u00f3digo postal n\u00e3o encontrado. Por favor verifique.';
+              cpInput.style.borderColor = '#dc2626';
+            }
+          }
+
+          // ── Rua via Nominatim (melhor esforço) ────────────────────
+          async function tentarPreencherRua(cp) {
+            try {
+              const url = 'https://nominatim.openstreetmap.org/search?postalcode=' + cp + '&country=Portugal&format=json&addressdetails=1&limit=1';
+              const resp = await fetch(url, { headers: { 'Accept-Language': 'pt-PT' } });
+              const data = await resp.json();
+
+              if (!data || data.length === 0) return;
+              const addr = data[0].address || {};
+              const rua = addr.road || addr.pedestrian || addr.footway || addr.street || '';
+              const loc = addr.city || addr.town || addr.village || addr.suburb || '';
+
+              if (rua && !ruaInput.value) {
+                ruaInput.value = rua;
+                ruaInput.style.borderColor = '#16a34a';
+                ruaInput.style.background = '#f0fdf4';
+              }
+              if (loc && !localidade.value) {
+                localidade.value = loc;
+                localidade.style.borderColor = '#16a34a';
+                localidade.style.background = '#f0fdf4';
+              }
+            } catch (_) { /* falhou silenciosamente */ }
+          }
+        },
+        preConfirm: () => {
+          const cp = document.getElementById('swal-cp').value.trim();
+          const rua = document.getElementById('swal-rua').value.trim();
+          const num = document.getElementById('swal-num').value.trim();
+          const comp = document.getElementById('swal-comp').value.trim();
+          const localidade = document.getElementById('swal-localidade').value.trim();
+
+          if (!cp || !rua || !num || !localidade) {
+            Swal.showValidationMessage('Por favor, preencha todos os campos obrigatórios (*).');
+            return false;
+          }
+
+          const cpRegex = /^\d{4}-\d{3}$/;
+          if (!cpRegex.test(cp)) {
+            Swal.showValidationMessage('O Código Postal deve estar no formato 0000-000.');
+            return false;
+          }
+
+          return { cp, rua, num, comp, localidade, concelho: cidadeEscolhida, distrito: nomeDistrito };
+        }
+      });
+
+      if (resultFinal.isConfirmed) {
+        const morada = resultFinal.value;
+        setCookie("localMoradaCompleta", encodeURIComponent(JSON.stringify(morada)), 365);
+        localStorage.setItem("localMoradaCompleta", JSON.stringify(morada));
+      }
+
+      if (resultFinal.isDenied) {
+        // Limpa cookies e refaz o fluxo desde a cidade
+        document.cookie = "localCidade=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+        document.cookie = "localEstado=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+        return fluxoLocalizacao("", cidadeTemp);
+      }
+
+      atualizarLocalizacao();
+    }
+
+    async function escolherLocalizacao() {
+      await atualizarLocalizacao();
+      if (checkCookie("localCidade") && checkCookie("localEstado")) return;
+
+      let buscarLocalizacao = await fetchLocation();
+      let uf = estados[buscarLocalizacao.region] || "";
+      let cidadeTemp = buscarLocalizacao.city;
+
+      await fluxoLocalizacao(uf, cidadeTemp);
+    }
+
+    escolherLocalizacao();
+  </script>
+
+</body>
+
+</html>// ── Distritos ────────────────────────────────────────────────────
+const estados = {
+"Aveiro": "AV", "Beja": "BE", "Braga": "BR", "Bragança": "BA", "Castelo Branco": "CB",
+"Coimbra": "CO", "Évora": "EV", "Faro": "FA", "Guarda": "GU", "Leiria": "LE",
+"Lisboa": "LI", "Lisbon": "LI", "Portalegre": "PA", "Porto": "PO", "Oporto": "PO", "Santarém": "SA",
+"Setúbal": "SE", "Viana do Castelo": "VC", "Vila Real": "VR", "Viseu": "VI",
+"Azores": "AC", "Açores": "AC", "Madeira": "MA"
+};
+
+const estados_input = {
+AV: "Aveiro", BE: "Beja", BR: "Braga", BA: "Bragança", CB: "Castelo Branco",
+CO: "Coimbra", EV: "Évora", FA: "Faro", GU: "Guarda", LE: "Leiria",
+LI: "Lisboa", PA: "Portalegre", PO: "Porto", SA: "Santarém",
+SE: "Setúbal", VC: "Viana do Castelo", VR: "Vila Real", VI: "Viseu",
+AC: "Açores", MA: "Madeira"
+};
+
+const cidades_por_estados = [
+["AV", "Águeda"], ["AV", "Albergaria-a-Velha"], ["AV", "Anadia"], ["AV", "Arouca"], ["AV", "Aveiro"], ["AV", "Castelo de
+Paiva"], ["AV", "Espinho"], ["AV", "Estarreja"], ["AV", "Ílhavo"], ["AV", "Mealhada"], ["AV", "Murtosa"], ["AV",
+"Oliveira de Azeméis"], ["AV", "Oliveira do Bairro"], ["AV", "Ovar"], ["AV", "Santa Maria da Feira"], ["AV", "São João
+da Madeira"], ["AV", "Sever do Vouga"], ["AV", "Vagos"], ["AV", "Vale de Cambra"],
+["BE", "Aljustrel"], ["BE", "Almodôvar"], ["BE", "Alvito"], ["BE", "Barrancos"], ["BE", "Beja"], ["BE", "Castro Verde"],
+["BE", "Cuba"], ["BE", "Ferreira do Alentejo"], ["BE", "Mértola"], ["BE", "Moura"], ["BE", "Odemira"], ["BE",
+"Ourique"], ["BE", "Serpa"], ["BE", "Vidigueira"],
+["BR", "Amares"], ["BR", "Barcelos"], ["BR", "Braga"], ["BR", "Cabeceiras de Basto"], ["BR", "Celorico de Basto"],
+["BR", "Esposende"], ["BR", "Fafe"], ["BR", "Guimarães"], ["BR", "Póvoa de Lanhoso"], ["BR", "Terras de Bouro"], ["BR",
+"Vieira do Minho"], ["BR", "Vila Nova de Famalicão"], ["BR", "Vila Verde"], ["BR", "Vizela"],
+["BA", "Alfândega da Fé"], ["BA", "Bragança"], ["BA", "Carrazeda de Ansiães"], ["BA", "Freixo de Espada à Cinta"],
+["BA", "Macedo de Cavaleiros"], ["BA", "Miranda do Douro"], ["BA", "Mirandela"], ["BA", "Mogadouro"], ["BA", "Torre de
+Moncorvo"], ["BA", "Vila Flor"], ["BA", "Vimioso"], ["BA", "Vinhais"],
+["CB", "Belmonte"], ["CB", "Castelo Branco"], ["CB", "Covilhã"], ["CB", "Fundão"], ["CB", "Idanha-a-Nova"], ["CB",
+"Oleiros"], ["CB", "Penamacor"], ["CB", "Proença-a-Nova"], ["CB", "Sertã"], ["CB", "Vila de Rei"], ["CB", "Vila Velha de
+Ródão"],
+["CO", "Arganil"], ["CO", "Cantanhede"], ["CO", "Coimbra"], ["CO", "Condeixa-a-Nova"], ["CO", "Figueira da Foz"], ["CO",
+"Góis"], ["CO", "Lousã"], ["CO", "Mira"], ["CO", "Miranda do Corvo"], ["CO", "Montemor-o-Velho"], ["CO", "Oliveira do
+Hospital"], ["CO", "Pampilhosa da Serra"], ["CO", "Penacova"], ["CO", "Penela"], ["CO", "Soure"], ["CO", "Tábua"],
+["CO", "Vila Nova de Poiares"],
+["EV", "Alandroal"], ["EV", "Arraiolos"], ["EV", "Borba"], ["EV", "Estremoz"], ["EV", "Évora"], ["EV",
+"Montemor-o-Novo"], ["EV", "Mora"], ["EV", "Mourão"], ["EV", "Portel"], ["EV", "Redondo"], ["EV", "Reguengos de
+Monsaraz"], ["EV", "Vendas Novas"], ["EV", "Viana do Alentejo"], ["EV", "Vila Viçosa"],
+["FA", "Albufeira"], ["FA", "Alcoutim"], ["FA", "Aljezur"], ["FA", "Castro Marim"], ["FA", "Faro"], ["FA", "Lagoa"],
+["FA", "Lagos"], ["FA", "Loulé"], ["FA", "Monchique"], ["FA", "Olhão"], ["FA", "Portimão"], ["FA", "São Brás de
+Alportel"], ["FA", "Silves"], ["FA", "Tavira"], ["FA", "Vila do Bispo"], ["FA", "Vila Real de Santo António"],
+["GU", "Aguiar da Beira"], ["GU", "Almeida"], ["GU", "Celorico da Beira"], ["GU", "Figueira de Castelo Rodrigo"], ["GU",
+"Fornos de Algodres"], ["GU", "Gouveia"], ["GU", "Guarda"], ["GU", "Manteigas"], ["GU", "Mêda"], ["GU", "Pinhel"],
+["GU", "Sabugal"], ["GU", "Seia"], ["GU", "Trancoso"], ["GU", "Vila Nova de Foz Côa"],
+["LE", "Alcobaça"], ["LE", "Alvaiázere"], ["LE", "Ansião"], ["LE", "Batalha"], ["LE", "Bombarral"], ["LE", "Caldas da
+Rainha"], ["LE", "Castanheira de Pêra"], ["LE", "Figueiró dos Vinhos"], ["LE", "Leiria"], ["LE", "Marinha Grande"],
+["LE", "Nazaré"], ["LE", "Óbidos"], ["LE", "Pedrógão Grande"], ["LE", "Peniche"], ["LE", "Pombal"], ["LE", "Porto de
+Mós"],
+["LI", "Alenquer"], ["LI", "Amadora"], ["LI", "Arruda dos Vinhos"], ["LI", "Azambuja"], ["LI", "Cadaval"], ["LI",
+"Cascais"], ["LI", "Lisboa"], ["LI", "Loures"], ["LI", "Lourinhã"], ["LI", "Mafra"], ["LI", "Odivelas"], ["LI",
+"Oeiras"], ["LI", "Sintra"], ["LI", "Sobral de Monte Agraço"], ["LI", "Torres Vedras"], ["LI", "Vila Franca de Xira"],
+["PA", "Alter do Chão"], ["PA", "Arronches"], ["PA", "Avis"], ["PA", "Campo Maior"], ["PA", "Castelo de Vide"], ["PA",
+"Crato"], ["PA", "Elvas"], ["PA", "Fronteira"], ["PA", "Gavião"], ["PA", "Marvão"], ["PA", "Monforte"], ["PA", "Nisa"],
+["PA", "Ponte de Sor"], ["PA", "Portalegre"], ["PA", "Sousel"],
+["PO", "Amarante"], ["PO", "Baião"], ["PO", "Felgueiras"], ["PO", "Gondomar"], ["PO", "Lousada"], ["PO", "Maia"], ["PO",
+"Marco de Canaveses"], ["PO", "Matosinhos"], ["PO", "Paços de Ferreira"], ["PO", "Paredes"], ["PO", "Penafiel"], ["PO",
+"Porto"], ["PO", "Póvoa de Varzim"], ["PO", "Santo Tirso"], ["PO", "Trofa"], ["PO", "Valongo"], ["PO", "Vila do Conde"],
+["PO", "Vila Nova de Gaia"],
+["SA", "Abrantes"], ["SA", "Alcanena"], ["SA", "Almeirim"], ["SA", "Alpiarça"], ["SA", "Benavente"], ["SA", "Cartaxo"],
+["SA", "Chamusca"], ["SA", "Constância"], ["SA", "Coruche"], ["SA", "Entroncamento"], ["SA", "Ferreira do Zêzere"],
+["SA", "Golegã"], ["SA", "Mação"], ["SA", "Ourém"], ["SA", "Rio Maior"], ["SA", "Salvaterra de Magos"], ["SA",
+"Santarém"], ["SA", "Sardoal"], ["SA", "Tomar"], ["SA", "Torres Novas"], ["SA", "Vila Nova da Barquinha"],
+["SE", "Alcácer do Sal"], ["SE", "Alcochete"], ["SE", "Almada"], ["SE", "Barreiro"], ["SE", "Grândola"], ["SE",
+"Moita"], ["SE", "Montijo"], ["SE", "Palmela"], ["SE", "Santiago do Cacém"], ["SE", "Seixal"], ["SE", "Sesimbra"],
+["SE", "Setúbal"], ["SE", "Sines"],
+["VC", "Arcos de Valdevez"], ["VC", "Caminha"], ["VC", "Melgaço"], ["VC", "Monção"], ["VC", "Paredes de Coura"], ["VC",
+"Ponte da Barca"], ["VC", "Ponte de Lima"], ["VC", "Valença"], ["VC", "Viana do Castelo"], ["VC", "Vila Nova de
+Cerveira"],
+["VR", "Alijó"], ["VR", "Boticas"], ["VR", "Chaves"], ["VR", "Mesão Frio"], ["VR", "Mondim de Basto"], ["VR",
+"Montalegre"], ["VR", "Murça"], ["VR", "Peso da Régua"], ["VR", "Ribeira de Pena"], ["VR", "Sabrosa"], ["VR", "Santa
+Marta de Penaguião"], ["VR", "Valpaços"], ["VR", "Vila Pouca de Aguiar"], ["VR", "Vila Real"],
+["VI", "Armamar"], ["VI", "Carregal do Sal"], ["VI", "Castro Daire"], ["VI", "Cinfães"], ["VI", "Lamego"], ["VI",
+"Mangualde"], ["VI", "Moimenta da Beira"], ["VI", "Mortágua"], ["VI", "Nelas"], ["VI", "Oliveira de Frades"], ["VI",
+"Penalva do Castelo"], ["VI", "Penedono"], ["VI", "Resende"], ["VI", "Santa Comba Dão"], ["VI", "São João da
+Pesqueira"], ["VI", "São Pedro do Sul"], ["VI", "Sátão"], ["VI", "Sernancelhe"], ["VI", "Tabuaço"], ["VI", "Tarouca"],
+["VI", "Tondela"], ["VI", "Vila Nova de Paiva"], ["VI", "Viseu"], ["VI", "Vouzela"],
+["AC", "Angra do Heroísmo"], ["AC", "Calheta"], ["AC", "Corvo"], ["AC", "Horta"], ["AC", "Lagoa"], ["AC", "Lajes das
+Flores"], ["AC", "Lajes do Pico"], ["AC", "Madalena"], ["AC", "Nordeste"], ["AC", "Ponta Delgada"], ["AC", "Povoação"],
+["AC", "Praia da Vitória"], ["AC", "Ribeira Grande"], ["AC", "Santa Cruz da Graciosa"], ["AC", "Santa Cruz das Flores"],
+["AC", "São Roque do Pico"], ["AC", "Velas"], ["AC", "Vila do Porto"], ["AC", "Vila Franca do Campo"],
+["MA", "Calheta"], ["MA", "Câmara de Lobos"], ["MA", "Funchal"], ["MA", "Machico"], ["MA", "Ponta do Sol"], ["MA",
+"Porto Moniz"], ["MA", "Porto Santo"], ["MA", "Ribeira Brava"], ["MA", "Santa Cruz"], ["MA", "Santana"], ["MA", "São
+Vicente"]
+];
+
+// ── Update UI with location ────────────────────────────────────
+async function atualizarLocalizacao() {
+let cidade = getCookie("localCidade");
+let estado = getCookie("localEstado");
+if (!cidade || !estado) {
+({ city: cidade, region: estado } = await fetchLocation());
+}
+document.querySelectorAll("#localCidade").forEach(el => el.textContent = cidade);
+document.querySelectorAll("#localEstado").forEach(el => el.textContent = estado);
+const banner = document.getElementById("localCidadeBanner");
+if (banner) banner.textContent = cidade;
+}
+
+// ── Modal de seleção de estado/cidade ─────────────────────────
+async function fluxoLocalizacao(ufInicial, cidadeTemp) {
+
+// ── PASSO 1: Selecionar estado ──────────────────────────────
+let { value: estadoEscolhido } = await Swal.fire({
+title: "Procure a loja mais perto de si!",
+text: "Escolha o seu distrito:",
+input: "select",
+inputOptions: estados_input,
+inputPlaceholder: "Escolha o seu distrito",
+inputValue: ufInicial,
+confirmButtonText: "Próximo →",
+confirmButtonColor: "#16a34a",
+allowOutsideClick: false,
+allowEscapeKey: false,
+inputValidator: value => value ? undefined : "Por favor, escolha o seu distrito."
+});
+
+if (!estadoEscolhido) return;
+setCookie("localEstado", estadoEscolhido, 365);
+
+let quais_opt_de_cidade = [];
+cidades_por_estados.forEach(item => {
+if (item[0] === estadoEscolhido) quais_opt_de_cidade.push(item[1]);
+});
+
+// ── PASSO 2: Selecionar cidade (com botão Voltar) ──────────
+let resultCidade = await Swal.fire({
+title: "Estamos quase lá...",
+text: "Agora, selecione o seu concelho:",
+input: "select",
+inputOptions: quais_opt_de_cidade,
+inputValue: Math.max(0, quais_opt_de_cidade.indexOf(cidadeTemp)),
+confirmButtonText: "Procurar loja mais próxima!",
+confirmButtonColor: "#16a34a",
+showDenyButton: true,
+denyButtonText: "← Trocar distrito",
+denyButtonColor: "#6b7280",
+allowOutsideClick: false,
+allowEscapeKey: false,
+inputValidator: value => (value !== "" && value !== undefined && value !== null) ? undefined : "Por favor, escolha o seu
+concelho.",
+});
+
+// Clicou em "Trocar estado" → volta pro passo 1
+if (resultCidade.isDenied) {
+return fluxoLocalizacao(estadoEscolhido, cidadeTemp);
+}
+
+if (resultCidade.value === undefined || resultCidade.value === false) return;
+
+let cidadeEscolhida = quais_opt_de_cidade[resultCidade.value];
+setCookie("localCidade", cidadeEscolhida, 365);
+
+// ── PASSO 3: Loading ────────────────────────────────────────
+await Swal.fire({
+title: "Procurando a loja mais próxima...",
+html: `A procurar a loja mais perto de si em <b>${cidadeEscolhida}</b>...`,
+timer: 5000,
+timerProgressBar: true,
+allowOutsideClick: false,
+didOpen: () => Swal.showLoading(),
+});
+
+// ── PASSO 4: Sucesso (com opção de corrigir cidade) ─────────
+let resultFinal = await Swal.fire({
+html: `A loja mais próxima fica a <b>1,6km</b> de si! A sua encomenda chegará entre 30 a 50 minutos.`,
+icon: "success",
+confirmButtonText: "Ver cardápio de ofertas!",
+confirmButtonColor: "#16a34a",
+showDenyButton: true,
+denyButtonText: "Concelho errado? Corrigir",
+denyButtonColor: "#9ca3af",
+allowOutsideClick: false,
+});
+
+if (resultFinal.isDenied) {
+// Limpa cookies e refaz o fluxo desde a cidade
+document.cookie = "localCidade=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+document.cookie = "localEstado=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+return fluxoLocalizacao("", cidadeTemp);
+}
+
+atualizarLocalizacao();
+}
+
+async function escolherLocalizacao() {
+await atualizarLocalizacao();
+if (checkCookie("localCidade") && checkCookie("localEstado")) return;
+
+let buscarLocalizacao = await fetchLocation();
+let uf = estados[buscarLocalizacao.region] || "";
+let cidadeTemp = buscarLocalizacao.city;
+
+await fluxoLocalizacao(uf, cidadeTemp);
+}
+
+escolherLocalizacao();
+</script>
+
+</body>
+
+</html>
