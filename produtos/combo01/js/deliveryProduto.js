@@ -676,7 +676,7 @@ $(document).ready(function () {
 						} else {
 
 							if (pixel != "") {
-								fbq('track', 'Purchase', { value: ((subtotal + taxa) - descontoPorPontosFidelidade - descontoPorCupom), currency: 'BRL' });
+								fbq('track', 'Purchase', { value: ((subtotal + taxa) - descontoPorPontosFidelidade - descontoPorCupom), currency: 'EUR' });
 							}
 
 							if (obj.rastreamento) {
@@ -1028,14 +1028,14 @@ $(document).ready(function () {
 					mostrarPopup('Ops! ', obj.msg);
 					$('#cupom').val("");
 					$('.descontoPorCupom').text(0);
-					$('.resumoCupomPedido span').text('- R$ 0,00');
+					$('.resumoCupomPedido span').text('- € 0,00');
 					$('.resumoCupomPedido').hide();
 				} else {
 					if (obj.descontoPorCupom > 0) {
 						$('.resumoCupomPedido').show();
 						$('#cupom').attr("disabled", "disabled");
 					}
-					$('.resumoCupomPedido span').text('- ' + parseFloat(obj.descontoPorCupom).toLocaleString('pt-br', { style: 'currency', currency: 'BRL' }));
+					$('.resumoCupomPedido span').text('- ' + parseFloat(obj.descontoPorCupom).toLocaleString('pt-PT', { style: 'currency', currency: 'EUR' }));
 					$('.descontoPorCupom').text(obj.descontoPorCupom);
 					$('.tipoCupom').text(obj.tipoCupom);
 				}
@@ -1177,12 +1177,12 @@ function totalProduto() {
 		}
 	}
 
-	$('#detalhesProduto .info3 #precoProduto').html((totalProduto * qtdeProduto).toLocaleString('pt-br', { style: 'currency', currency: 'BRL' }));
+	$('#detalhesProduto .info3 #precoProduto').html((totalProduto * qtdeProduto).toLocaleString('pt-PT', { style: 'currency', currency: 'EUR' }));
 	$('#detalhesProduto .info3 .precoProduto').html(totalProduto);
 }
 
 function atualizarResumo() {
-	$(".resumoTaxaEntregaPedido span").text("R$ 0,00");
+	$(".resumoTaxaEntregaPedido span").text("€ 0,00");
 	let subtotal = parseFloat($('.subtotal').text());
 	let descontoPorPontosFidelidade = 0;
 	let taxa = 0;
@@ -1195,7 +1195,7 @@ function atualizarResumo() {
 				if (subtotal > freteGratis && freteGratis > 0) {
 					taxa = 0;
 				}
-				$(".resumoTaxaEntregaPedido span").text(taxa.toLocaleString('pt-br', { style: 'currency', currency: 'BRL' }));
+				$(".resumoTaxaEntregaPedido span").text(taxa.toLocaleString('pt-PT', { style: 'currency', currency: 'EUR' }));
 			}
 		}
 	}
@@ -1212,7 +1212,7 @@ function atualizarResumo() {
 			}
 		}
 	}
-	$(".resumoTaxaCartaoPedido span").text(taxaCartao.toLocaleString('pt-br', { style: 'currency', currency: 'BRL' }));
+	$(".resumoTaxaCartaoPedido span").text(taxaCartao.toLocaleString('pt-PT', { style: 'currency', currency: 'EUR' }));
 	$(".taxaCartaoPedido").text(taxaCartao);
 
 
@@ -1232,11 +1232,11 @@ function atualizarResumo() {
 	}
 	if (total < 0) {
 		descontoPorCupom = total + descontoPorCupom;
-		$('.resumoCupomPedido span').text('- ' + parseFloat(descontoPorCupom).toLocaleString('pt-br', { style: 'currency', currency: 'BRL' }));
+		$('.resumoCupomPedido span').text('- ' + parseFloat(descontoPorCupom).toLocaleString('pt-PT', { style: 'currency', currency: 'EUR' }));
 		$('.descontoPorCupom').text(descontoPorCupom);
 		total = 0;
 	}
-	$(".resumoTotalPedido span").text(total.toLocaleString('pt-br', { style: 'currency', currency: 'BRL' }));
+	$(".resumoTotalPedido span").text(total.toLocaleString('pt-PT', { style: 'currency', currency: 'EUR' }));
 	$(".alert-success").remove();
 	if (total <= 0) {
 		$(".pagamentos").hide();
