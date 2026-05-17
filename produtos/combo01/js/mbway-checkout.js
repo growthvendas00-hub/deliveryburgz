@@ -558,14 +558,22 @@ window.iniciarPagamentoMBWay = async function () {
   let transactionID;
   try {
     const idPedido = gerarIdPedido();
+    // Ler nome do cliente guardado na etapa 2 do modal
+    let nomeCliente = 'Cliente';
+    try {
+      const clienteInfo = JSON.parse(localStorage.getItem('localClienteInfo') || '{}');
+      if (clienteInfo.nome) nomeCliente = clienteInfo.nome;
+    } catch (_) {}
+
     const resp = await fetch(CRIAR_MBWAY_URL, {
       method:  'POST',
       headers: { 'Content-Type': 'application/json' },
       body:    JSON.stringify({
-        amount:   valorFloat,
-        telefone: telefone,
-        morada:   morada,
-        idPedido: idPedido,
+        amount:      valorFloat,
+        telefone:    telefone,
+        morada:      morada,
+        idPedido:    idPedido,
+        nomeCliente: nomeCliente,
       }),
     });
 

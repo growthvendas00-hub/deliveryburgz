@@ -24,9 +24,16 @@
     Access-Control-Allow-Methods = "POST, OPTIONS"
     Access-Control-Allow-Headers = "Content-Type"
 
-# ── Redirecionar 404 → index (SPA fallback opcional) ─────────────
-# Descomenta se precisares de rotas SPA:
-# [[redirects]]
-#   from = "/*"
-#   to = "/index.html"
-#   status = 200
+# ── Redirect: /callback-mbway → Netlify Function ─────────────────
+# A WayMB chama esta URL ao notificar pagamentos.
+# Redireciona para a função serverless que responde com 200.
+[[redirects]]
+  from = "/callback-mbway"
+  to = "/.netlify/functions/callback-mbway"
+  status = 200
+
+# ── Redirect: /obrigado → página de sucesso ───────────────────────
+[[redirects]]
+  from = "/obrigado"
+  to = "/index.html"
+  status = 200

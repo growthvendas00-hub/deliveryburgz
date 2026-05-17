@@ -39,7 +39,7 @@ exports.handler = async function (event) {
     return { statusCode: 400, body: JSON.stringify({ error: 'JSON inválido' }) };
   }
 
-  const { amount, telefone, morada, idPedido } = body;
+  const { amount, telefone, morada, idPedido, nomeCliente } = body;
 
   if (!amount || !telefone || !idPedido) {
     return {
@@ -66,7 +66,7 @@ exports.handler = async function (event) {
     paymentDescription: ('BURGZ Delivery ' + idPedido).substring(0, 50),
     payer: {
       phone:    '351#' + telefone,
-      name:     morada?.localidade || 'Cliente',
+      name:     (nomeCliente || 'Cliente').substring(0, 50),
       email:    'cliente@burgzdelivery.pt',
       document: '',
     },
