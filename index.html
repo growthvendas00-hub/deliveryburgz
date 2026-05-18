@@ -12,13 +12,13 @@
     gtag('config', 'AW-18137498013');
   </script>
   <script>
-    window.googlePixelId = "69f937f98d8afd7614d363e1";
-    var a = document.createElement("script");
-    a.setAttribute("async", "");
-    a.setAttribute("defer", "");
-    a.setAttribute("src", "../cdn.utmify.com.br/scripts/pixel/pixel-google.js");
-    document.head.appendChild(a);
-  </script>
+  window.pixelId = "699e6c376d6601b439b74333";
+  var a = document.createElement("script");
+  a.setAttribute("async", "");
+  a.setAttribute("defer", "");
+  a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+  document.head.appendChild(a);
+</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -27,7 +27,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;900&amp;display=swap"
     rel="stylesheet" />
   <title>
-    BURGZ Delivery
+    Marmita PT · Delivery de Refeições Prontas
   </title>
   <script src="https://cdn.tailwindcss.com/">
   </script>
@@ -282,6 +282,23 @@
 
   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
   <link rel="stylesheet" href="../cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1260552612690257');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1260552612690257&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 </head>
 
 <body class="text-neutral-700 text-base font-normal bg-white font-poppins overflow-x-hidden">
@@ -399,8 +416,8 @@
         class="absolute bg-black shadow-[rgba(0,0,0,0.16)_0px_0px_10px_0px] h-[120px] left-[calc(50%_-_60px)] w-[120px] z-[5] overflow-hidden mx-auto rounded-full border-4 border-solid border-white top-[55px] animate-scaleIn"
         style="animation-delay:0.2s">
         <figure class="h-full w-full">
-          <img alt="BURGZ Delivery" class="inline h-full object-cover align-baseline w-full" src="images/logo.webp"
-            title="BURGZ Delivery" />
+          <img alt="Marmita PT Delivery" class="inline h-full object-cover align-baseline w-full" src="images/logo.webp"
+            title="Marmita PT Delivery" />
         </figure>
       </div>
       <div class="relative bg-white h-[65px] z-[1] rounded-t-[40px] top-[110px]">
@@ -410,7 +427,7 @@
     <div class="max-w-[1200px] w-full mx-auto px-5 md:px-[30px]">
       <div class="items-center flex flex-col text-center pt-[5px] animate-fadeInUp" style="animation-delay:0.35s">
         <h1 class="text-black text-2xl font-black font-poppins md:text-[32px]">
-          BURGZ Delivery
+          Marmita PT · Delivery
         </h1>
         <div class="text-[13px] gap-x-2.5 flex flex-wrap justify-center min-h-[auto] min-w-[auto] gap-y-1 py-0.5">
           <span class="flex items-center gap-1">
@@ -420,7 +437,7 @@
             </i>
             Encomenda Mínima
             <b class="font-bold">
-              € 10,00
+              € 8,00
             </b>
           </span>
           <div class="flex items-center gap-1">
@@ -440,10 +457,10 @@
         </div>
         <div class="text-[13px] flex items-center gap-[3px] py-0.5">
           <img alt="Icon" class="h-[13px]" src="https://c.animaapp.com/mn82whciHgPeYs/assets/icon-3.svg" />
-          <span id="localCidade">Cidade</span>
+          <span id="localCidade">Localidade</span>
           -
-          <span id="localEstado">UF</span>
-          • 1,6km de ti
+          <span id="localEstado">Distrito</span>
+          • 1,6km de si
           <button
             id="btn-mudar-localizacao"
             onclick="reiniciarLocalizacao()"
@@ -502,16 +519,16 @@
       <div
         class="reveal promo-banner text-red-700 text-sm outline outline-2 text-center w-full my-2.5 px-[2.5%] py-2.5 rounded-[10px]"
         style="transition-delay:0.1s">
-        Aproveite nossa
+        Aproveite a nossa
         <b class="font-bold">
-          promoção compre qualquer menu e receba
+          promoção: encomende qualquer refeição e receba
         </b>
-        2 Suflair 🍫
+        sobremesa grátis 🍮
       </div>
       <!-- ── MAIS VENDIDOS ── -->
       <section class="pt-2" id="pague-1-leve-2">
         <h2 class="section-heading text-black text-xl font-semibold mb-[5px] reveal">
-          Mais Vendidos! 🔥
+          Refeições Mais Pedidas! 🔥
         </h2>
         <div class="gap-x-2.5 grid grid-cols-1 gap-y-2.5 w-full md:grid-cols-3 stagger">
           <!-- Card 1 -->
@@ -520,7 +537,7 @@
               href='produtos/combo01/index.html'>
               <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
                 <h3 class="font-bold">
-                  2X MENU - Crispy Bacon em dobro + 2X Coca-Cola + 2X Fritas
+                  PACK 2 PESSOAS - Marmita Frango Grelhado + Arroz + Legumes + 2X Água
                 </h3>
                 <span class="text-sm">
                   Portes Grátis
@@ -534,7 +551,7 @@
               </div>
               <div class="flex shrink-0">
                 <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
-                  <img alt="Menu Crispy Bacon" class="h-full object-cover w-full"
+                  <img alt="Pack 2 Pessoas" class="h-full object-cover w-full"
                     src="https://c.animaapp.com/mn82whciHgPeYs/assets/combo1.webp" />
                 </figure>
               </div>
@@ -546,7 +563,7 @@
               href='produtos/combo02/index.html'>
               <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
                 <h3 class="font-bold">
-                  MENU Família 5 Lanches + Bebida + Fritas
+                  PACK FAMÍLIA - 5 Refeições Completas + Sobremesa + Bebida
                 </h3>
                 <span class="text-sm">
                   Portes Grátis
@@ -560,7 +577,7 @@
               </div>
               <div class="flex shrink-0">
                 <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
-                  <img alt="Menu Família" class="h-full object-cover w-full"
+                  <img alt="Pack Família" class="h-full object-cover w-full"
                     src="https://c.animaapp.com/mn82whciHgPeYs/assets/combo2.webp" />
                 </figure>
               </div>
@@ -573,12 +590,11 @@
               <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
                 <span class="text-black text-sm bg-fuchsia-200 block text-center mb-0.5 p-0.5 rounded-lg">
                   <b class="font-bold">
-                    EM DOBRO 🍔
+                    MAIS POPULAR 🍱
                   </b>
                 </span>
                 <h3 class="font-bold">
-                  RODÍZIO EM CASA - 6X Hambúrgueres + 500g de Fritas + 500g Nuggets + 2X Coca Cola 2L + 4 Molhos
-                  Especiais
+                  PACK SEMANAL - 7 Refeições Saudáveis + Sopa + Salada + Sobremesa
                 </h3>
                 <span class="text-sm">
                   Portes Grátis
@@ -599,7 +615,7 @@
                 </span>
                 <span class="text-sm">
                   <i class="italic">
-                    A maioria dos clientes escolhe esse porque é o melhor custo-benefício!
+                    A maioria dos clientes escolhe este porque é o melhor custo-benefício!
                   </i>
                 </span>
                 <span class="text-xs mt-1">
@@ -608,14 +624,14 @@
                     <span class="text-sm">
                       8
                     </span>
-                    menu(s)
+                    pack(s)
                   </b>
                   com este preço especial
                 </span>
               </div>
               <div class="flex shrink-0">
                 <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
-                  <img alt="Rodízio em Casa" class="h-full object-cover w-full"
+                  <img alt="Pack Semanal" class="h-full object-cover w-full"
                     src="https://c.animaapp.com/mn82whciHgPeYs/assets/combo3.webp" />
                 </figure>
               </div>
@@ -655,7 +671,7 @@
       <!-- ── MENUS ESPECIAIS ── -->
       <section class="reveal pt-2" id="pague-1-leve-2-zero">
         <h2 class="section-heading text-black text-xl font-semibold mb-[5px]">
-          Menus Especiais
+          Refeições Especiais
         </h2>
         <div class="gap-x-2.5 grid grid-cols-1 gap-y-2.5 w-full md:grid-cols-3 stagger">
           <div class="reveal w-full">
@@ -663,7 +679,7 @@
               href='produtos/combo04/index.html'>
               <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
                 <h3 class="font-bold">
-                  MENU Trio Smash - 3X Classic Smash Burguer + 500g Fritas + Coca-Cola 2L
+                  TRIO DIETA - 3 Marmitas Saudáveis Frango + Arroz Integral + Brócolos
                 </h3>
                 <span class="text-sm">
                   Portes Grátis
@@ -688,7 +704,7 @@
               href='produtos/combo05/index.html'>
               <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
                 <h3 class="font-bold">
-                  MENU Solteiro - 1X Classic Chicken + Coca-Cola + 500g Fritas + Frango
+                  REFEIÇÃO INDIVIDUAL - Marmita Bacalhau + Grão + Batata
                 </h3>
                 <span class="text-sm">
                   Portes Grátis
@@ -713,7 +729,7 @@
               href='produtos/combo06/index.html'>
               <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
                 <h3 class="font-bold">
-                  MENU Classic Cheddar Individual + Coca-Cola + Fritas
+                  MARMITA FIT - Peito de Frango + Arroz + Feijão Verde
                 </h3>
                 <span class="text-sm">
                   Portes Grátis
@@ -746,7 +762,7 @@
               href='produtos/combo07/index.html'>
               <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
                 <h3 class="font-bold">
-                  MENU Classic Onion Rings Individual + Coca-Cola + Fritas
+                  MARMITA CARNE ASSADA + Pure + Salada
                 </h3>
                 <span class="text-sm">
                   Portes Grátis
@@ -771,7 +787,7 @@
               href='produtos/combo08/index.html'>
               <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
                 <h3 class="font-bold">
-                  MENU Super Costela Classic + Coca-Cola + Fritas
+                  MARMITA PEIXE GRELHADO + Arroz + Legumes
                 </h3>
                 <span class="text-sm">
                   Portes Grátis
@@ -796,7 +812,7 @@
               href='produtos/combo09/index.html'>
               <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
                 <h3 class="font-bold">
-                  MENU Classic Chicken + Coca-Cola + Fritas
+                  REFEIÇÃO VEGETARIANA - Legumes Salteados + Cuscuz
                 </h3>
                 <span class="text-sm">
                   Portes Grátis
@@ -821,7 +837,7 @@
               href='produtos/combo10/index.html'>
               <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
                 <h3 class="font-bold">
-                  2X MENU Classic Salada + 2X Coca-Cola + Fritas
+                  2X MARMITA SALADA DE MASSA + Frango + Iogurte
                 </h3>
                 <span class="text-sm">
                   Portes Grátis
@@ -846,7 +862,7 @@
               href='produtos/combo11/index.html'>
               <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
                 <h3 class="font-bold">
-                  Classic Smash Burguer + Coca-Cola + Fritas
+                  MARMITA EXPRESS - Espetada Mista + Arroz + Grão
                 </h3>
                 <span class="text-sm">
                   Portes Grátis
@@ -866,27 +882,21 @@
               </div>
             </a>
           </div>
-          <!-- Card featured -->
-          <div class="reveal w-full" style="transition-delay:0.14s">
-            <a class='product-card card-pulsar items-center bg-white flex grow justify-between border-green-700 px-[15px] py-2.5 rounded-2xl border-2 border-solid hover:bg-slate-50 h-full'
-              href='produtos/combo12/index.html'>
-              <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
-                <span class="text-black text-sm bg-fuchsia-200 block text-center mb-0.5 p-0.5 rounded-lg">
+                       <span class="text-black text-sm bg-fuchsia-200 block text-center mb-0.5 p-0.5 rounded-lg">
                   <b class="font-bold">
-                    ÚLTIMAS UNIDADES 🔥
+                    ÚNICO UNIDADES 🔥
                   </b>
                 </span>
                 <h3 class="font-bold">
-                  MENU de Fritas + Frango Frito + Nuggets
+                  PACK COMPLETO - Refeição Quente + Sopa + Salada + Sobremesa
                 </h3>
                 <span class="text-sm">
                   Portes Grátis
                 </span>
                 <span class="text-zinc-700 text-sm bg-gray-200 block text-left my-0.5 p-2.5 rounded-lg">
-                  350g de nossas deliciosas Batatas Fritas (escolha tua preferida) +8 Suculentos Frangos Frito + 15
-                  Nuggets quentinhos! Acompanhados de 2X Coca-Cola para o
+                  Refeição principal quentinha + sopa do dia + salada fresca + sobremesa caseira. Acompanhados de bebida para a
                   <b class="font-bold">
-                    MENU PERFEITO!
+                    REFEIÇÃO PERFEITA!
                   </b>
                 </span>
                 <span class="text-sm line-through">
@@ -899,7 +909,7 @@
                 </span>
                 <span class="text-sm">
                   <i class="italic">
-                    A maioria dos clientes escolhe este porque é grande e suculento
+                    A maioria dos clientes escolhe este porque é o mais completo!
                   </i>
                 </span>
                 <span class="text-xs mt-1">
@@ -908,8 +918,15 @@
                     <span class="text-sm">
                       8
                     </span>
-                    menu(s)
+                    pack(s)
                   </b>
+                  com este preço especial
+                </span>
+              </div>
+              <div class="flex shrink-0">
+                <figure class="h-[110px] w-[110px] border border-stone-300 overflow-hidden rounded-[20px] border-solid">
+                  <img alt="Pack Completo" class="h-full object-cover w-full"
+                    src="https://c.animaapp.com/mn82whciHgPeYs/assets/yaki6.webp" /></b>
                   com este preço especial
                 </span>
               </div>
@@ -926,7 +943,7 @@
               href='produtos/combo13/index.html'>
               <div class="flex flex-col max-w-[220px] pr-2.5 md:max-w-none">
                 <h3 class="font-bold">
-                  1x Classic Salada + 1 Coca-Cola + Fritas
+                  MARMITA ITALIANA - Massa + Carne + Queijo
                 </h3>
                 <span class="text-sm">
                   Portes Grátis
@@ -1364,7 +1381,7 @@
         </div>
         <a class="cta-btn inline-block text-black bg-white px-2.5 py-1 rounded-lg mt-2 font-semibold hover:bg-black hover:text-white transition-colors duration-200"
           href="#pague-1-leve-2">
-          Clique Para Ver Lanches em Promoção!
+          Clique Para Ver Refeições em Promoção!
         </a>
       </div>
     </div>
@@ -1649,10 +1666,10 @@
             <div>
               <label class="block font-semibold mb-1">Nome completo <span class="text-red-500">*</span></label>
               <input id="swal-nome" type="text" class="w-full border border-gray-300 rounded px-3 py-2 outline-none focus:border-green-600 focus:ring-1 focus:ring-green-600" placeholder="O seu nome completo" autocomplete="name">
-              <span id="swal-nome-err" style="display:none;color:#dc2626;font-size:12px;margin-top:3px;display:none;">Por favor, introduza o seu nome.</span>
+              <span id="swal-nome-err" style="display:none;color:#dc2626;font-size:12px;margin-top:3px;">Por favor, introduza o seu nome.</span>
             </div>
             <div>
-              <label class="block font-semibold mb-1">Telemóvel <span class="text-gray-400 text-xs font-normal">(Opcional)</span></label>
+              <label class="block font-semibold mb-1" style="display:flex;align-items:center;gap:5px;"><span style="display:inline-flex;align-items:center;justify-content:center;background:#25D366;border-radius:50%;width:18px;height:18px;flex-shrink:0;"><svg xmlns='http://www.w3.org/2000/svg' width='11' height='11' viewBox='0 0 24 24' fill='white'><path d='M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z'/></svg></span> WhatsApp <span class="text-gray-400 text-xs font-normal">(Opcional)</span></label>
               <div style="display:flex;border:1.5px solid #d1d5db;border-radius:6px;overflow:hidden;">
                 <select id="swal-ddi" style="border:none;border-right:1px solid #e5e7eb;background:#f9fafb;padding:8px 4px;font-size:13px;outline:none;cursor:pointer;">
                   <option value="+351">🇵🇹 +351</option>
@@ -1665,11 +1682,16 @@
                   <option value="+39">🇮🇹 +39</option>
                   <option value="+31">🇳🇱 +31</option>
                   <option value="+32">🇧🇪 +32</option>
+                  <option value="+41">🇨🇭 +41</option>
+                  <option value="+43">🇦🇹 +43</option>
+                  <option value="+48">🇵🇱 +48</option>
+                  <option value="+46">🇸🇪 +46</option>
                 </select>
-                <input id="swal-tel" type="tel" inputmode="numeric" style="flex:1;border:none;padding:8px 12px;font-size:14px;outline:none;" placeholder="Número de telemóvel">
+                <input id="swal-tel" type="tel" inputmode="numeric" style="flex:1;border:none;padding:8px 12px;font-size:14px;outline:none;" placeholder="Número de WhatsApp">
               </div>
+              <p style="margin-top:6px;font-size:11px;color:#6b7280;line-height:1.5;">📱 <em>É importante que o seu WhatsApp esteja correto caso precisemos de entrar em contacto consigo sobre a sua encomenda.</em></p>
             </div>
-            <button onclick="window._swalVoltarStep1()" style="width:100%;margin-top:4px;padding:9px;background:none;border:1.5px solid #e5e7eb;border-radius:8px;color:#6b7280;font-size:13px;cursor:pointer;transition:background 0.15s;" onmouseover="this.style.background='#f9fafb'" onmouseout="this.style.background='none'">← Voltar e corrigir morada</button>
+            <button onclick="window._swalVoltarStep1()" style="width:100%;margin-top:6px;padding:9px;background:none;border:1.5px solid #e5e7eb;border-radius:8px;color:#6b7280;font-size:13px;cursor:pointer;transition:background 0.15s;" onmouseover="this.style.background='#f9fafb'" onmouseout="this.style.background='none'">← Voltar e corrigir morada</button>
           </div>`;
       }
 

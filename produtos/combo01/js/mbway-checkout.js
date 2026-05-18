@@ -1,4 +1,4 @@
-/**
+﻿/**
  * mbway-checkout.js
  * ─────────────────────────────────────────────────────────────────
  * Integração MB WAY via Netlify Functions (proxy seguro).
@@ -532,6 +532,11 @@ window.iniciarPagamentoMBWay = async function () {
   const valorFormatado = valorFloat.toFixed(2).replace('.', ',');
   const morada         = getMorada();
 
+  // Pixel: InitiateCheckout
+  if (typeof fbq === 'function') {
+    fbq('track', 'InitiateCheckout', { value: valorFloat, currency: 'EUR' });
+  }
+
   // 1. Painel deslizante → recolher telemóvel
   const telefone = await abrirPainelMBWay(valorFormatado, morada);
   if (!telefone) return;
@@ -612,6 +617,10 @@ window.iniciarPagamentoMBWay = async function () {
 
   // 5. Resultado final
   if (resultado.success) {
+    // Pixel: Purchase
+    if (typeof fbq === 'function') {
+      fbq('track', 'Purchase', { value: valorFloat, currency: 'EUR' });
+    }
     await Swal.fire({
       icon: 'success',
       title: '✅ Pagamento confirmado!',
